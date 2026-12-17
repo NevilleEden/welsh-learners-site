@@ -13,7 +13,7 @@
     "Magazine or news": "Cylchgrawn neu newyddion",
     "Podcast or radio": "Podlediad neu radio",
     "TV or video": "Teledu neu fideo",
-    "Conversation group": "Grŵp sgwrsio",
+    "Using Welsh": "Defnyddio'r Gymraeg",
     "Community online": "Cymuned ar-lein",
     "Dialect or reference": "Tafodiaith neu gyfeirlyfr",
     "Own tool": "Ein hoffer ni"
@@ -23,7 +23,7 @@
     "Course": "course", "App": "app", "Practice drills": "app",
     "Dictionary or tool": "dict", "Reader or book": "read", "Magazine or news": "read",
     "Podcast or radio": "listen", "TV or video": "listen",
-    "Conversation group": "talk", "Community online": "talk",
+    "Using Welsh": "talk", "Community online": "talk",
     "Dialect or reference": "ref", "Own tool": "own"
   };
   var COST_CY = {

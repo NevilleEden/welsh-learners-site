@@ -316,7 +316,7 @@
     {
       "name": "Mentrau Iaith",
       "url": "https://mentrauiaith.cymru",
-      "type": "Conversation group",
+      "type": "Using Welsh",
       "level": "All levels",
       "dialect": "Local",
       "cost": "Free",
@@ -328,7 +328,7 @@
     {
       "name": "Hapus i Siarad",
       "url": "https://mentrauiaith.cymru/en/hapus-i-siarad-happy-to-talk",
-      "type": "Conversation group",
+      "type": "Using Welsh",
       "level": "All levels",
       "dialect": "Local",
       "cost": "Free",
@@ -340,7 +340,7 @@
     {
       "name": "Sadwrn Siarad",
       "url": "https://learnwelsh.cymru/learning/sadwrn-siarad/",
-      "type": "Conversation group",
+      "type": "Using Welsh",
       "level": "All levels",
       "dialect": "Local",
       "cost": "Free for some",
@@ -352,7 +352,7 @@
     {
       "name": "Gwynedd Welsh activities map",
       "url": "https://gwynedd.llyw.cymru/en/Council/The-Welsh-Language/Welsh-Language-Activities.aspx",
-      "type": "Conversation group",
+      "type": "Using Welsh",
       "level": "All levels",
       "dialect": "Gogledd",
       "cost": "Free",
@@ -364,7 +364,7 @@
     {
       "name": "Cymdeithas Madog: Siop Siarad",
       "url": "https://madog.org",
-      "type": "Conversation group",
+      "type": "Using Welsh",
       "level": "All levels",
       "dialect": "Mixed",
       "cost": "Free",
@@ -376,7 +376,7 @@
     {
       "name": "u3a Welsh conversation",
       "url": "https://www.u3a.org.uk/members-area/subjects/welsh",
-      "type": "Conversation group",
+      "type": "Using Welsh",
       "level": "All levels",
       "dialect": "Mixed",
       "cost": "Free for some",
@@ -504,7 +504,7 @@
     {
       "name": "Hwyliaith",
       "url": "https://hwyliaith.cymru/",
-      "type": "Conversation group",
+      "type": "Using Welsh",
       "level": "Mynediad to Sylfaen",
       "dialect": "Not stated",
       "cost": "Paid",
@@ -528,7 +528,7 @@
     {
       "name": "Garth Newydd immersion weekends",
       "url": "https://paned.cymru/collections/welsh-days-out-and-courses",
-      "type": "Course",
+      "type": "Using Welsh",
       "level": "All levels",
       "dialect": "Not stated",
       "cost": "Paid",
@@ -540,7 +540,7 @@
     {
       "name": "Map of Welsh meet-ups",
       "url": "https://www.google.com/maps/d/viewer?mid=12gf3J_4ozjROzhzuUbv_xip5VOfZNyc",
-      "type": "Conversation group",
+      "type": "Using Welsh",
       "level": "All levels",
       "dialect": "Not stated",
       "cost": "Free",
