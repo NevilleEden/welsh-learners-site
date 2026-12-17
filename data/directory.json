@@ -13,7 +13,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Cyrsiau cenedlaethol, gan 10 darparwr. Am ddim i bobl 16–25 oed ac i staff addysg.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "SaySomethinginWelsh",
@@ -27,7 +27,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Cwrs siarad trwy wrando. Mae fersiwn i'r Gogledd ac i'r De. Rhaid talu bob mis, ond mae cyfnod prawf am ddim.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Croeso (OpenLearn)",
@@ -41,7 +41,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Cwrs am ddim i ddechreuwyr gan y Brifysgol Agored. Mae'n dysgu Cymraeg y De.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Duolingo Welsh",
@@ -55,7 +55,7 @@
       "status": "Frozen",
       "checked": "2026-12-17",
       "noteCy": "Mae llawer o bobl yn ei ddefnyddio. Does dim byd newydd ers diwedd 2023. Mae'n dda i ddysgu bob dydd, ond dydy hwn ddim yn gwrs llawn.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Ymestyn",
@@ -69,7 +69,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Gemau, cwisiau a chardiau fflach ar gyfer gramadeg a geirfa lefel Canolradd. Rhaid talu bob mis (tua £5–£10).",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Nant Gwrtheyrn",
@@ -83,7 +83,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Canolfan iaith yn Llithfaen, ar Ben Llŷn. Cyrsiau wythnos, o Fynediad i Uwch. Gelli di aros yno neu deithio bob dydd. Mae cyrsiau am ddim i bobl sy'n gweithio yng Nghymru.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Get Welsh Words",
@@ -97,7 +97,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Gwefan gan Lywodraeth Cymru. Mae'n dangos pa eiriadur sy'n iawn ar gyfer pob gair.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Geiriadur Bangor / Ap Geiriaduron",
@@ -111,7 +111,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Geiriadur Cymraeg–Saesneg hawdd i ddysgwyr, gyda'r ffurfiau lluosog. Mae ap ar gyfer ffôn hefyd.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Geiriadur Prifysgol Cymru",
@@ -125,7 +125,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Y geiriadur mawr, hanesyddol. Mae'n dda i weld o ble mae gair yn dod.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Porth Termau (National Terminology Portal)",
@@ -139,7 +139,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Termau safonol o lawer o eiriaduron, mewn un chwiliad. Ar gyfer gwaith a Chymraeg technegol.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Cysgliad (Cysill and Cysgeir)",
@@ -153,7 +153,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Gwirio sillafu, gramadeg a threigladau, a geiriaduron hefyd. Am ddim i unigolion, ar Windows yn unig. Mae Cysill Ar-lein yn gwirio testun byr.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Gweiadur",
@@ -167,7 +167,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Geiriadur manwl ar-lein, gyda chenedl, lluosog ac enghreifftiau. Am ddim, ond rhaid cofrestru gyda chyfeiriad e-bost.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Amdani books",
@@ -181,7 +181,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Tua 40 o lyfrau i ddysgwyr, ar gyfer pob lefel. Mae llyfrau sain hefyd.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Lingo Newydd",
@@ -195,7 +195,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Cylchgrawn gan Golwg i oedolion sy'n dysgu. Mae geirfa i dy helpu di. Mae rhai erthyglau am ddim ar-lein ar Lingo360.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Hwyl yr Haf and Hwyl y Nadolig",
@@ -209,7 +209,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Cylchgronau'r haf a'r Nadolig gan Dysgu Cymraeg, gydag erthyglau ar gyfer pob lefel.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "parallel.cymru",
@@ -223,7 +223,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Erthyglau yn Gymraeg ac yn Saesneg, ochr yn ochr. Mae rhestr o idiomau hefyd.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Golwg and Golwg360",
@@ -237,7 +237,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Newyddion yn Gymraeg, am ddim, drwy'r dydd (Golwg360). Rhaid talu am gylchgrawn Golwg bob wythnos.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "BBC Cymru Fyw",
@@ -251,7 +251,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Newyddion yn Gymraeg gan y BBC.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Ffolio Cymru",
@@ -265,7 +265,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Siop e-lyfrau Cymraeg, gan gynnwys llyfrau Amdani a geiriaduron.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Pigion: Highlights for Welsh Learners",
@@ -279,7 +279,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Darnau gorau'r mis o Radio Cymru, i ddysgwyr, gyda geirfa. Ar BBC Sounds: Y Podlediad Dysgu Cymraeg.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Pont (Radio Cymru)",
@@ -293,7 +293,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Sgyrsiau gyda siaradwyr Cymraeg newydd am ddysgu a defnyddio'r iaith. Ar BBC Sounds, gyda Phigion.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "BBC Radio Cymru",
@@ -307,7 +307,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Radio Cymraeg bob dydd: sgwrs, cerddoriaeth a lleisiau o bob rhan o Gymru.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Liz Learns Welsh",
@@ -321,7 +321,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Dysgwraig yn sgwrsio gyda dysgwyr eraill am ddysgu Cymraeg.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Doctoriaid Cymraeg",
@@ -335,7 +335,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Podlediad dwyieithog i ddysgwyr ar ddechrau'r daith.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "S4C Dysgu Cymraeg",
@@ -349,7 +349,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Tudalennau S4C i ddysgwyr: ble i ddechrau, sut mae isdeitlau'n gweithio, fideos byr ar gyfer pob lefel, a chylchlythyr bob mis. Mae'r rhaglenni ar S4C Clic a BBC iPlayer.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Newyddion S4C with Welsh subtitles",
@@ -363,7 +363,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Newyddion S4C ar y we ac mewn ap. Mae tab Dysgu Cymraeg gyda help i ddysgwyr.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Mentrau Iaith",
@@ -377,7 +377,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Mentrau lleol sy'n trefnu boreau coffi, teithiau cerdded a sgyrsiau. Chwilia am Fenter dy sir.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Hapus i Siarad",
@@ -391,7 +391,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Siopau a busnesau sy'n hapus i siarad Cymraeg gyda dysgwyr. Mae map ar y dudalen.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Sadwrn Siarad",
@@ -405,7 +405,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Gweithdai siarad ar ddydd Sadwrn gan Dysgu Cymraeg, mewn llefydd ar draws Cymru.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Gwynedd Welsh activities map",
@@ -419,7 +419,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Map gan y Cyngor o grwpiau a gweithgareddau Cymraeg yng Ngwynedd.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Cymdeithas Madog: Siop Siarad",
@@ -433,7 +433,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Grŵp sgwrsio ar-lein bob mis, am ddim. Dysgwyr o bob lefel sy'n ei redeg.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "u3a Welsh conversation",
@@ -447,7 +447,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Grwpiau Cymraeg i aelodau u3a, gan gynnwys grwpiau ar-lein os nad oes grŵp lleol.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Sgwrs Dysgwyr Cymraeg (Discord)",
@@ -461,7 +461,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Gweinydd Discord i ddysgwyr, ar gyfer sgwrsio ac ymarfer.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "r/learnwelsh",
@@ -475,7 +475,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Cymuned ar Reddit ar gyfer cwestiynau ac adnoddau.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "The dialects of Welsh (People's Collection)",
@@ -489,7 +489,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Hen recordiadau o bobl yn siarad tafodiaith, gyda mapiau. Gan Sain Ffagan a Phrifysgol Caerdydd.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "We Learn Welsh blog",
@@ -503,7 +503,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Erthyglau cyfeillgar am idiomau, bratiaith a'r gwahaniaethau rhwng y Gogledd a'r De.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Omniglot: Welsh idioms",
@@ -517,7 +517,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Rhestr fer o idiomau, gyda'r ystyr llythrennol a'r ystyr go iawn.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "A Dictionary of Welsh and English Idiomatic Phrases",
@@ -531,7 +531,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Tua 12,000 o idiomau ac ymadroddion, Cymraeg–Saesneg a Saesneg–Cymraeg.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Idiomau Cymraeg",
@@ -548,7 +548,7 @@
       "blurb": "Dros 90 o idiomau, gyda sain a chardiau fflach.",
       "blurbEn": "Over 90 idioms, with audio and flashcards.",
       "noteCy": "Ein ap idiomau: cardiau fflach, pynciau a sain ar gyfer 98 idiom, o'r Gogledd yn bennaf. Mae ffynhonnell i bob un.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Geirfa",
@@ -565,7 +565,7 @@
       "blurb": "Dril geirfa: cardiau fflach a theipio, gyda sain. Ychwanega dy eiriau dy hun.",
       "blurbEn": "Vocabulary drill: flashcards and typing, with audio. Add your own words.",
       "noteCy": "Ein dril geirfa. Ychwanega dy eiriau dy hun, o unrhyw dafodiaith ac ar unrhyw lefel, neu adolyga ein rhestr ni o tua 300 gair (Cymraeg y Gogledd, lefel Uwch). Cardiau fflach, teipio, a sain mewn llais o'r Gogledd neu'r De. Mae dy eiriau'n cael eu cadw yn dy borwr.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Odliadur",
@@ -581,7 +581,7 @@
       "blurb": "Chwilio am odlau: tua 81,000 o eiriau.",
       "blurbEn": "Find rhymes: about 81,000 words.",
       "noteCy": "Ein teclyn odli i feirdd a chynghanedd. Teipia ddiwedd gair i weld pob gair sy'n odli: tua 81,000 o eiriau.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Hwyliaith",
@@ -595,7 +595,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Cynllun \"Do and Say\" gan Nia Llywelyn: dysgu siarad Cymraeg drwy gemau a gweithgareddau, heb ramadeg. Mae fersiwn i deuluoedd ac i gymunedau, straeon Sam y Ci, ac arosiadau yng Ngorllewin Cymru.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Doctor Cymraeg books",
@@ -609,7 +609,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Llyfrau ymarferol i ddysgwyr gan Stephen Rule, er enghraifft 67 Favourite Welsh Verbs. Mae cwrs ar-lein i ddechreuwyr ar ei wefan hefyd.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Garth Newydd immersion weekends",
@@ -623,7 +623,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Penwythnosau Cymraeg yn unig, mewn tŷ yn Llanbedr Pont Steffan: coginio, cymdeithasu a digwyddiadau lleol. Cwmni dielw sy'n eu rhedeg. Mwy o wybodaeth am lefelau: Paned.Cymru.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     },
     {
       "name": "Map of Welsh meet-ups",
@@ -637,7 +637,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Map Google o grwpiau ymarfer Cymraeg a digwyddiadau Cymraeg, gan Paned.Cymru. Mae'n haws ei ddefnyddio ar gyfrifiadur nag ar ffôn.",
-      "noteCyChecked": false
+      "noteCyChecked": true
     }
   ]
 }
