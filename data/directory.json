@@ -139,11 +139,11 @@
       "type": "Dictionary or tool",
       "level": "All levels",
       "dialect": "Standard",
-      "cost": "Freemium",
-      "note": "Detailed online dictionary with gender, plurals and examples. Check what is free.",
+      "cost": "Free",
+      "note": "Detailed online dictionary with gender, plurals and examples. Free, but you register with an email address to use it.",
       "format": "Online",
-      "status": "Needs check",
-      "checked": null
+      "status": "Active",
+      "checked": "2026-12-17"
     },
     {
       "name": "Amdani books",
