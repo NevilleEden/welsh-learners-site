@@ -14,7 +14,7 @@
   --c-dict: #6b4fa0;     --c-dict-bg: #efeaf8;     /* heather */
   --c-read: #b7791f;     --c-read-bg: #fbf1df;     /* gorse */
   --c-listen: #b83280;   --c-listen-bg: #fbe9f3;   /* foxglove */
-  --c-talk: #2f855a;     --c-talk-bg: #e5f4ec;     /* moss */
+  --c-talk: #4a5a6e;     --c-talk-bg: #e8ecf1;     /* slate */
   --c-ref: #8a6d3b;      --c-ref-bg: #f4efe4;      /* bracken */
   --c-own: var(--dragon); --c-own-bg: var(--dragon-pale);
   --amber: #8a5a12; --amber-pale: #fbf0dc;
@@ -131,7 +131,7 @@ input, select {
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag { font-size: 0.78rem; padding: 2px 9px; border-radius: 999px; background: #efece5; color: var(--slate); }
 .tag.type { background: var(--accent-bg); color: var(--accent); font-weight: 600; }
-.tag.free { background: var(--c-talk-bg); color: var(--c-talk); }
+.tag.free { font-weight: 600; }
 .tag.warn { background: var(--amber-pale); color: var(--amber); }
 .tag.ours { background: var(--dragon); color: #fff; font-weight: 600; }
 .meta { margin-top: auto; font-size: 0.8rem; color: var(--muted); }
