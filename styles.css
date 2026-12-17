@@ -64,11 +64,9 @@ section h2 { font-size: 1.35rem; margin: 0 0 12px; }
 .choice button {
   font: inherit; font-weight: 600; cursor: pointer;
   padding: 10px 18px; border-radius: 999px;
-  border: 2px solid var(--btn, var(--slate)); background: var(--card); color: var(--ink);
+  --btn: var(--slate); border: 2px solid var(--btn); background: var(--card); color: var(--ink);
 }
-.choice button[data-dialect="gog"] { --btn: var(--dragon); }
-.choice button[data-dialect="de"] { --btn: var(--c-course); }
-.choice button[data-dialect="both"] { --btn: var(--c-dict); }
+/* Dialect buttons stay neutral so their colour isn't confused with the resource-type colours */
 .choice button[aria-checked="true"] { background: var(--btn); color: #fff; }
 .choice button[aria-checked="true"] .en { color: rgba(255,255,255,0.85); }
 .choice button:focus-visible, select:focus-visible, input:focus-visible, .tool a:focus-visible { outline: 3px solid var(--sea); outline-offset: 2px; }
@@ -152,3 +150,11 @@ blockquote p.en { font-size: 1rem; font-weight: 400; }
   .filters label.search { grid-column: 1 / -1; }
   body { font-size: 16px; }
 }
+
+/* Colour key for the directory */
+.colour-key { margin: 4px 0 10px; font-size: 0.9rem; color: var(--muted); }
+.colour-key summary { cursor: pointer; font-weight: 600; }
+.key { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 0.86rem; color: var(--muted); }
+.key li { display: flex; align-items: center; gap: 6px; }
+.key i { width: 14px; height: 14px; border-radius: 4px; background: var(--sw); flex: none; }
+.key .k-own-sw i { background: var(--dragon-pale); border: 2px solid var(--dragon); }

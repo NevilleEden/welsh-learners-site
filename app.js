@@ -209,3 +209,9 @@
         "Methwyd llwytho'r cyfeiriadur. · The directory couldn't be loaded.";
     });
 })();
+
+// Show the colour key open on wider screens; on phones it starts folded.
+(function () {
+  var k = document.getElementById("colour-key");
+  if (k && window.matchMedia && window.matchMedia("(min-width: 700px)").matches) k.open = true;
+})();
