@@ -8,6 +8,12 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script src="site.config.js"></script>
+  <script>
+    // Always open at the top on reload, rather than the browser restoring the
+    // old scroll position; links to a section (#cyfeiriadur etc.) still work.
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    if (!location.hash) window.scrollTo(0, 0);
+  </script>
 </head>
 <body>
   <a class="skip" href="#cyfeiriadur">Neidio i'r cyfeiriadur · Skip to the directory</a>
