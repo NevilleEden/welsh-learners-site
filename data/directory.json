@@ -63,15 +63,15 @@
     },
     {
       "name": "Nant Gwrtheyrn",
-      "url": "https://www.nantgwrtheyrn.org",
+      "url": "https://www.nantgwrtheyrn.org/learn/",
       "type": "Course",
       "level": "All levels",
       "dialect": "Not stated",
-      "cost": "Paid",
-      "note": "Residential language centre on Llŷn. Check current courses and dialect.",
+      "cost": "Free for some",
+      "note": "Canolfan Iaith a Threftadaeth Cymru at Llithfaen on Llŷn. Week-long courses from Mynediad to Uwch, residential or daily travel. Fully funded courses for people working in Wales (Work Welsh, health and care, education).",
       "format": "In person, residential",
-      "status": "Needs check",
-      "checked": null
+      "status": "Active",
+      "checked": "2026-12-17"
     },
     {
       "name": "Get Welsh Words",
