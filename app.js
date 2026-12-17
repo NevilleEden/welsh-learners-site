@@ -121,6 +121,16 @@
     render();
   }
 
+  // Welsh note first (in simple Welsh) once a fluent speaker has checked it;
+  // until then the English note shows on its own.
+  function noteHtml(e) {
+    if (e.noteCy && e.noteCyChecked) {
+      return '<p class="note" lang="cy">' + esc(e.noteCy) + "</p>" +
+        '<p class="note note-en en" lang="en">' + esc(e.note) + "</p>";
+    }
+    return '<p class="note" lang="en">' + esc(e.note) + "</p>";
+  }
+
   function reportLink(e) {
     if (!SITE.formReportUrl) return "";
     var href = SITE.formReportUrl.replace("RESOURCE", encodeURIComponent(e.name));
@@ -145,7 +155,7 @@
     return '<li class="card k-' + (KIND[e.type] || "other") + '">' +
       "<h3>" + title + "</h3>" +
       '<div class="tags">' + tags.join("") + "</div>" +
-      '<p class="note" lang="en">' + esc(e.note) + "</p>" +
+      noteHtml(e) +
       (e.url ? "" : '<span class="nolink">Dolen i ddod · Link coming</span>') +
       '<p class="meta">' + esc(e.format) + " · " + meta + "</p>" + reportLink(e) + "</li>";
   }
@@ -199,7 +209,7 @@
   function init(data) {
     entries = data.entries.map(function (e) {
       e._levels = levelsOf(e.level);
-      e._text = [e.name, e.note, e.type, TYPE_CY[e.type], e.format].join(" ").toLowerCase();
+      e._text = [e.name, e.note, e.noteCyChecked ? e.noteCy : "", e.type, TYPE_CY[e.type], e.format].join(" ").toLowerCase();
       return e;
     });
     renderTools();
