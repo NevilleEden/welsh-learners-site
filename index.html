@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="cy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dy lwybr di i'r Gymraeg · Your path into Welsh</title>
+  <meta name="description" content="Cyfeiriadur o'r adnoddau gorau ar gyfer dysgu Cymraeg, o'r Gogledd a'r De. A curated directory of the best resources for learning Welsh, north and south.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.config.js"></script>
+</head>
+<body>
+  <a class="skip" href="#cyfeiriadur">Neidio i'r cyfeiriadur · Skip to the directory</a>
+
+  <header class="hero">
+    <div class="wrap">
+      <svg class="stones" viewBox="0 0 120 24" aria-hidden="true">
+        <ellipse cx="10" cy="16" rx="9" ry="5"/><ellipse cx="38" cy="13" rx="10" ry="5.5"/>
+        <ellipse cx="68" cy="15" rx="9" ry="5"/><ellipse cx="97" cy="11" rx="11" ry="6"/>
+      </svg>
+      <h1 id="site-title">Dy lwybr di i'r Gymraeg</h1>
+      <p class="en" id="site-title-en">Your path into Welsh</p>
+      <p class="intro">Y lle i ddod o hyd i'r adnoddau gorau ar gyfer dysgu Cymraeg, o'r Gogledd a'r De.</p>
+      <p class="intro en">The place to find the best resources for learning Welsh, from the north and the south.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="dialect" aria-labelledby="dialect-q">
+      <h2 id="dialect-q">Pa Gymraeg wyt ti'n ei dysgu? <span class="en">Which Welsh are you learning?</span></h2>
+      <div class="choice" role="radiogroup" aria-labelledby="dialect-q">
+        <button type="button" role="radio" data-dialect="gog">Gogledd <span class="en">North</span></button>
+        <button type="button" role="radio" data-dialect="de">De <span class="en">South</span></button>
+        <button type="button" role="radio" data-dialect="both">Y ddau <span class="en">Both</span></button>
+      </div>
+      <p class="hint" id="dialect-hint"></p>
+    </section>
+
+    <section class="ours" aria-labelledby="ours-h">
+      <h2 id="ours-h">Ein hoffer ni <span class="en">Our own tools</span></h2>
+      <p class="lead">Wedi'u gwneud ar gyfer y wefan hon, am ddim. · Made for this site, free to use.</p>
+      <ul class="tools" id="tools"></ul>
+    </section>
+
+    <section id="cyfeiriadur" aria-labelledby="dir-h">
+      <h2 id="dir-h">Cyfeiriadur <span class="en">Directory</span></h2>
+
+      <form class="filters" onsubmit="return false">
+        <label class="search">
+          <span class="visually-hidden">Chwilio · Search</span>
+          <input id="q" type="search" placeholder="Chwilio… · Search…" autocomplete="off">
+        </label>
+        <label>
+          <span>Math <span class="en">Type</span></span>
+          <select id="f-type"><option value="">Pob math</option></select>
+        </label>
+        <label>
+          <span>Lefel <span class="en">Level</span></span>
+          <select id="f-level">
+            <option value="">Pob lefel</option>
+            <option value="0">Mynediad (A1)</option>
+            <option value="1">Sylfaen (A2)</option>
+            <option value="2">Canolradd (B1)</option>
+            <option value="3">Uwch (B2+)</option>
+          </select>
+        </label>
+        <label>
+          <span>Cost</span>
+          <select id="f-cost"><option value="">Unrhyw gost</option></select>
+        </label>
+      </form>
+
+      <p class="count" id="count" aria-live="polite"></p>
+      <ul class="cards" id="list"></ul>
+    </section>
+
+    <section class="about" id="amdanom" aria-labelledby="about-h">
+      <h2 id="about-h">Amdanom ni <span class="en">About</span></h2>
+      <blockquote>
+        <p lang="cy">Mae angen sawl math o gerrig i godi wal.</p>
+        <p class="en">It takes many kinds of stone to build a wall.</p>
+      </blockquote>
+      <p class="en">This is an independent, free guide for everyone learning Welsh: north and south, beginners and confident speakers. It doesn't replace courses; it points you to the best of them, and to the places where you can read, listen and speak.</p>
+      <p class="en">Every entry is checked against its own website, and shows when it was last checked. Entries marked <em>Angen gwirio · Needs check</em> haven't been confirmed yet. The curator's notes are in English for now; Welsh versions are coming.</p>
+      <p class="en">We're not linked to any of the organisations listed. Your north/south choice is saved only in your own browser; this site sets no cookies and does no tracking.</p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p id="updated"></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
