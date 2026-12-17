@@ -17,3 +17,5 @@ A static site with no build step:
 Edit `data/directory.json`, keeping the same fields as the other entries, and update `"updated"` at the top. Commit and push: Vercel redeploys automatically.
 
 Entries with `"type": "Own tool"` also appear in the "Ein hoffer ni · Our own tools" showcase.
+
+Deployed automatically by Vercel from the `main` branch.
