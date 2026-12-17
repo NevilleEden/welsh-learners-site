@@ -129,9 +129,12 @@ input, select {
 .card h3 a:hover { color: var(--accent); text-decoration: underline; }
 .card .note { margin: 0; font-size: 0.95rem; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
-.tag { font-size: 0.78rem; padding: 2px 9px; border-radius: 999px; background: #efece5; color: var(--slate); }
+.tag { white-space: nowrap; font-size: 0.78rem; padding: 2px 9px; border-radius: 999px; background: #efece5; color: var(--slate); }
 .tag.type { background: var(--accent-bg); color: var(--accent); font-weight: 600; }
 .tag.free { font-weight: 600; }
+.tag .tl { font-weight: 600; }
+.tag .en { font-size: 0.95em; }
+.tag.free .en { font-weight: 400; }
 .tag.warn { background: var(--amber-pale); color: var(--amber); }
 .tag.ours { background: var(--dragon); color: #fff; font-weight: 600; }
 .meta { margin-top: auto; font-size: 0.8rem; color: var(--muted); }

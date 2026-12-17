@@ -42,6 +42,25 @@
     "Local": "Lleol",
     "Not stated": "Heb nodi"
   };
+  var DIALECT_EN = {
+    "Gogledd": "North", "De": "South", "Gogledd + De (choice)": "North or South",
+    "Standard": "Standard", "Mixed": "Mixed", "Regional": "Regional",
+    "Local": "Local", "Not stated": "Not stated"
+  };
+  var COST_EN = { "Free": "Free", "Free for some": "Free for some", "Freemium": "Partly free", "Paid": "Paid" };
+
+  // "Lefel: Mynediad–Sylfaen", built from the parsed levels so every card uses the four Welsh names.
+  function levelLabel(text) {
+    var l = levelsOf(text);
+    if (l.length === LEVELS.length) return "Pob lefel · All levels";
+    if (l.length === 1) return LEVELS[l[0]];
+    return LEVELS[l[0]] + "–" + LEVELS[l[l.length - 1]];
+  }
+  function labelled(cy, en, value, valueEn, extra) {
+    return '<span class="tag' + (extra || "") + '"><span class="tl">' + cy + ':</span> ' + esc(value) +
+      (valueEn && valueEn !== value ? ' <span class="en">· ' + esc(valueEn) + '</span>' : "") + "</span>";
+  }
+
   var MONTHS = ["Ionawr", "Chwefror", "Mawrth", "Ebrill", "Mai", "Mehefin",
     "Gorffennaf", "Awst", "Medi", "Hydref", "Tachwedd", "Rhagfyr"];
   var HINTS = {
@@ -108,9 +127,9 @@
       : esc(e.name);
     var tags = [
       '<span class="tag type">' + esc(TYPE_CY[e.type] || e.type) + "</span>",
-      '<span class="tag">' + esc(e.level) + "</span>",
-      '<span class="tag">' + esc(DIALECT_CY[e.dialect] || e.dialect) + "</span>",
-      '<span class="tag' + (e.cost === "Free" ? " free" : "") + '">' + esc(COST_CY[e.cost] || e.cost) + "</span>"
+      labelled("Lefel", "Level", levelLabel(e.level)),
+      labelled("Tafodiaith", "Dialect", DIALECT_CY[e.dialect] || e.dialect, DIALECT_EN[e.dialect]),
+      labelled("Cost", "Cost", COST_CY[e.cost] || e.cost, COST_EN[e.cost], e.cost === "Free" ? " free" : "")
     ];
     if (e.type === "Own tool") tags.unshift('<span class="tag ours">Rhan o\'r wefan hon · Part of this site</span>');
     if (e.beta) tags.push('<span class="tag warn">Fersiwn prawf · Beta</span>');
