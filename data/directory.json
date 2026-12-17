@@ -479,13 +479,13 @@
       "level": "Uwch and beyond",
       "dialect": "Gogledd",
       "cost": "Free",
-      "note": "Our vocabulary drill: about 300 words and phrases met in Uwch-level reading, with flashcards, typed answers and audio. Progress is saved in your browser.",
+      "note": "Our vocabulary drill: about 300 words and phrases met in Uwch-level reading, plus any words you add yourself. Flashcards, typed answers and audio. Your words and progress are saved in your browser, with a backup file to move them to another device.",
       "format": "Online",
       "status": "Active",
       "checked": "2026-12-17",
       "beta": true,
-      "blurb": "Dril geirfa: cardiau fflach a theipio, gyda sain.",
-      "blurbEn": "Vocabulary drill: flashcards and typing, with audio."
+      "blurb": "Dril geirfa: cardiau fflach a theipio, gyda sain. Ychwanega dy eiriau dy hun.",
+      "blurbEn": "Vocabulary drill: flashcards and typing, with audio. Add your own words."
     },
     {
       "name": "Odliadur",
