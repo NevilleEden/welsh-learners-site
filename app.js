@@ -217,7 +217,7 @@
 
     document.getElementById("updated").textContent =
       "Diweddarwyd y cyfeiriadur · Directory updated: " + fmtDate(data.updated);
-    setDialect(readPref());
+    setDialect(readPref() || "both");
   }
 
   if (SITE.name) {
