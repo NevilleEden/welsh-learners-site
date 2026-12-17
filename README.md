@@ -18,4 +18,4 @@ Edit `data/directory.json`, keeping the same fields as the other entries, and up
 
 Entries with `"type": "Own tool"` also appear in the "Ein hoffer ni · Our own tools" showcase.
 
-Deployed automatically by Vercel from the `main` branch.
+Deployed automatically by Vercel whenever `main` changes.
