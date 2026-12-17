@@ -45,7 +45,7 @@
     },
     {
       "name": "Duolingo Welsh",
-      "url": "https://www.duolingo.com",
+      "url": "https://www.duolingo.com/course/cy/en/Learn-Welsh",
       "type": "App",
       "level": "Mynediad to Sylfaen",
       "dialect": "Not stated",
@@ -101,7 +101,7 @@
     },
     {
       "name": "Geiriadur Bangor / Ap Geiriaduron",
-      "url": "https://www.gov.wales/welsh-language-dictionaries-and-thesaurus",
+      "url": "https://geiriadur.bangor.ac.uk/",
       "type": "Dictionary or tool",
       "level": "All levels",
       "dialect": "Standard",
@@ -129,7 +129,7 @@
     },
     {
       "name": "Porth Termau (National Terminology Portal)",
-      "url": "https://www.termau.org",
+      "url": "https://termau.cymru/",
       "type": "Dictionary or tool",
       "level": "Uwch and beyond",
       "dialect": "Standard",
@@ -143,7 +143,7 @@
     },
     {
       "name": "Cysgliad (Cysill and Cysgeir)",
-      "url": "https://www.bangor.ac.uk/canolfanbedwyr/cysgliad_am_ddim.php.en",
+      "url": "https://www.cysgliad.com/en/",
       "type": "Dictionary or tool",
       "level": "Sylfaen and beyond",
       "dialect": "Standard",
@@ -171,7 +171,7 @@
     },
     {
       "name": "Amdani books",
-      "url": "https://learnwelsh.cymru/learning/amdani-series/",
+      "url": "https://books.wales/reading/amdani/",
       "type": "Reader or book",
       "level": "Mynediad to Uwch",
       "dialect": "Mixed",
@@ -199,16 +199,16 @@
     },
     {
       "name": "Hwyl yr Haf and Hwyl y Nadolig",
-      "url": "https://www.learnwelsh.cymru/learning/reading/",
+      "url": "https://www.learnwelsh.cymru/news/hwyl-yr-haf-1/",
       "type": "Magazine or news",
       "level": "Mynediad to Uwch",
       "dialect": "Mixed",
       "cost": "Free",
-      "note": "Seasonal Learn Welsh magazines with articles graded for every level.",
+      "note": "Learn Welsh's magazines for learners, with articles graded for every level. The newest issue we could find is summer 2025.",
       "format": "Online",
-      "status": "Active",
+      "status": "Needs check",
       "checked": "2026-12-17",
-      "noteCy": "Cylchgronau'r haf a'r Nadolig gan Dysgu Cymraeg, gydag erthyglau ar gyfer pob lefel.",
+      "noteCy": "Cylchgronau Dysgu Cymraeg i ddysgwyr, gydag erthyglau ar gyfer pob lefel. Haf 2025 ydy'r rhifyn diweddaraf i ni ei weld.",
       "noteCyChecked": true
     },
     {
@@ -395,7 +395,7 @@
     },
     {
       "name": "Sadwrn Siarad",
-      "url": "https://learnwelsh.cymru/learning/sadwrn-siarad/",
+      "url": "https://www.learnwelsh.cymru/learning/sadwrn-siarad/",
       "type": "Using Welsh",
       "level": "All levels",
       "dialect": "Local",
@@ -409,7 +409,7 @@
     },
     {
       "name": "Gwynedd Welsh activities map",
-      "url": "https://gwynedd.llyw.cymru/en/Council/The-Welsh-Language/Welsh-Language-Activities.aspx",
+      "url": "https://www.gwynedd.llyw.cymru/en-gb/council-and-democracy/the-welsh-language/welsh-language-activities",
       "type": "Using Welsh",
       "level": "All levels",
       "dialect": "Gogledd",
@@ -423,16 +423,16 @@
     },
     {
       "name": "Cymdeithas Madog: Siop Siarad",
-      "url": "https://madog.org",
+      "url": "https://madog.org/courses/siop-siarad/",
       "type": "Using Welsh",
       "level": "All levels",
       "dialect": "Mixed",
       "cost": "Free",
-      "note": "Free monthly online conversation group, run by learners at all levels.",
+      "note": "Free monthly online hour of conversation at beginner, intermediate or advanced level, each led by an advanced or native speaker. Run by Cymdeithas Madog, based in North America.",
       "format": "Online",
       "status": "Active",
       "checked": "2026-12-17",
-      "noteCy": "Grŵp sgwrsio ar-lein bob mis, am ddim. Dysgwyr o bob lefel sy'n ei redeg.",
+      "noteCy": "Awr o sgwrsio ar-lein bob mis, am ddim, ar dair lefel. Siaradwr rhugl sy'n arwain pob grŵp. Gan Gymdeithas Madog, yng Ngogledd America.",
       "noteCyChecked": true
     },
     {
@@ -521,7 +521,7 @@
     },
     {
       "name": "A Dictionary of Welsh and English Idiomatic Phrases",
-      "url": "https://www.uwp.co.uk/book/dictionary-of-welsh-and-english-idiomatic-phrases/",
+      "url": "https://www.uwp.co.uk/book/a-dictionary-of-welsh-and-english-idiomatic-phrases/",
       "type": "Reader or book",
       "level": "Uwch and beyond",
       "dialect": "Standard",
