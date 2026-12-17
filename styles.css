@@ -161,3 +161,21 @@ blockquote p.en { font-size: 1rem; font-weight: 400; }
 .key li { display: flex; align-items: center; gap: 6px; }
 .key i { width: 14px; height: 14px; border-radius: 4px; background: var(--sw); flex: none; }
 .key .k-own-sw i { background: var(--dragon-pale); border: 2px solid var(--dragon); }
+
+/* Plain text pages (privacy) */
+.page { padding-top: 24px; }
+.page h1 { margin: 10px 0 6px; }
+.page .lead { font-size: 1.1rem; margin: 0 0 20px; }
+.page h3 { margin: 18px 0 4px; font-size: 1rem; }
+.page h3 .en { font-size: 0.85em; margin-left: 0.35em; }
+.page p .en, .plain .en { display: block; margin-top: 4px; }
+.back a, .foot a { color: var(--sea); }
+ul.plain { padding-left: 1.1em; margin: 0; }
+ul.plain li { margin-bottom: 10px; }
+
+/* Suggestion and report links */
+.suggest { margin: 18px 0 6px; font-weight: 600; }
+.suggest a { color: var(--sea); }
+.report { margin: 6px 0 0; font-size: 0.78rem; }
+.report a { color: var(--muted); }
+.report a:hover, .report a:focus { color: var(--sea); }

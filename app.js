@@ -121,6 +121,12 @@
     render();
   }
 
+  function reportLink(e) {
+    if (!SITE.formReportUrl) return "";
+    var href = SITE.formReportUrl.replace("RESOURCE", encodeURIComponent(e.name));
+    return '<p class="report"><a href="' + esc(href) + '" target="_blank" rel="noopener">Rhoi gwybod am broblem <span class="en">· Report a problem</span></a></p>';
+  }
+
   function card(e) {
     var title = e.url
       ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(e.name) + "</a>"
@@ -141,7 +147,7 @@
       '<div class="tags">' + tags.join("") + "</div>" +
       '<p class="note" lang="en">' + esc(e.note) + "</p>" +
       (e.url ? "" : '<span class="nolink">Dolen i ddod · Link coming</span>') +
-      '<p class="meta">' + esc(e.format) + " · " + meta + "</p></li>";
+      '<p class="meta">' + esc(e.format) + " · " + meta + "</p>" + reportLink(e) + "</li>";
   }
 
   function render() {
@@ -233,4 +239,14 @@
 (function () {
   var k = document.getElementById("colour-key");
   if (k && window.matchMedia && window.matchMedia("(min-width: 700px)").matches) k.open = true;
+})();
+
+// Point the suggestion links at the form, and show them only when a form is set.
+(function () {
+  var S = window.SITE || {};
+  if (!S.formUrl) return;
+  [].forEach.call(document.querySelectorAll(".form-link"), function (a) {
+    a.href = S.formUrl; a.target = "_blank"; a.rel = "noopener";
+  });
+  [].forEach.call(document.querySelectorAll(".suggest, .form-only"), function (el) { el.hidden = false; });
 })();

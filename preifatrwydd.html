@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="cy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preifatrwydd · Privacy</title>
+  <meta name="description" content="Sut mae'r wefan hon yn trin gwybodaeth. How this site handles information.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.config.js"></script>
+</head>
+<body>
+  <main class="wrap page">
+    <p class="back"><a href="./">← Yn ôl i'r wefan · Back to the site</a></p>
+
+    <h1>Preifatrwydd <span class="en">Privacy</span></h1>
+    <p class="lead">Dydyn ni ein hunain ddim yn casglu gwybodaeth amdanoch chi. <span class="en">We don't collect any information about you ourselves.</span></p>
+
+    <section class="about">
+      <h2>Yn fyr <span class="en">In short</span></h2>
+      <ul class="plain">
+        <li>Does dim cyfrifon, dim cwcis hysbysebu a dim dadansoddi ymwelwyr.
+          <span class="en">There are no accounts, no advertising cookies and no visitor tracking or analytics.</span></li>
+        <li>Mae'r ffurflen awgrymiadau yn ddienw: dydy hi ddim yn gofyn am eich enw na'ch e-bost.
+          <span class="en">The suggestions form is anonymous: it doesn't ask for your name or email.</span></li>
+        <li>Mae'r dewis tafodiaith yn cael ei gadw ar eich dyfais chi yn unig.
+          <span class="en">Your dialect choice is stored on your own device only.</span></li>
+      </ul>
+    </section>
+
+    <section class="about">
+      <h2>Y manylion <span class="en">The details</span></h2>
+
+      <h3>Pwy sy'n rhedeg y wefan <span class="en">Who runs this site</span></h3>
+      <p><span id="owner-cy"></span> <span class="en" id="owner-en"></span></p>
+
+      <h3>Gwesteio <span class="en">Hosting</span></h3>
+      <p>Mae'r wefan yn cael ei gwesteio gan Vercel. Fel pob gwesteiwr gwe, mae Vercel yn cadw cofnodion technegol byr, gan gynnwys cyfeiriadau IP, er mwyn rhedeg a diogelu'r gwasanaeth. Dydyn ni ddim yn defnyddio'r cofnodion hyn i adnabod neb.
+        <span class="en">This site is hosted by Vercel. Like every web host, Vercel keeps short-lived technical logs, including IP addresses, to run and protect the service. We don't use these logs to identify anyone. See <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener">Vercel's privacy notice</a>.</span></p>
+
+      <h3>Eich dewis tafodiaith <span class="en">Your dialect choice</span></h3>
+      <p>Pan fyddwch chi'n dewis Gogledd, De neu'r ddau, mae'r wefan yn cofio hynny yn storfa leol eich porwr, er mwyn i chi beidio â gorfod dewis eto. Dydy hyn byth yn gadael eich dyfais. Gallwch ei glirio trwy glirio data'r wefan yn eich porwr.
+        <span class="en">When you choose North, South or both, the site remembers it in your browser's local storage so you don't have to choose again. It never leaves your device, and you can remove it by clearing this site's data in your browser.</span></p>
+
+      <h3>Y ffurflen awgrymiadau <span class="en">The suggestions form</span></h3>
+      <p>Mae'r ffurflen ar Google Forms. Dydy hi ddim yn casglu cyfeiriadau e-bost nac yn gofyn i chi fewngofnodi. Peidiwch â rhoi eich enw na'ch manylion cyswllt ynddi, os gwelwch yn dda. Os bydd rhywun yn gwneud hynny, byddwn ni'n dileu'r rhan honno. Gan nad ydyn ni'n gwybod pwy anfonodd awgrym, allwn ni ddim ateb. Mae Google yn cadw ei gofnodion technegol ei hun.
+        <span class="en">The form runs on Google Forms. It doesn't collect email addresses or ask you to sign in. Please don't include your name or contact details. If anyone does, we delete that part. Because we don't know who sent a suggestion, we can't reply to it. Google keeps its own technical logs: see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</span></p>
+
+      <h3>Gwefannau eraill <span class="en">Other sites</span></h3>
+      <p>Mae'r cyfeiriadur yn cysylltu â gwefannau eraill, gan gynnwys ein hoffer ni. Mae gan bob un ei reolau preifatrwydd ei hun.
+        <span class="en">The directory links to other websites, including our own tools. Each has its own privacy rules.</span></p>
+
+      <h3>Cwestiynau neu bryderon <span class="en">Questions or concerns</span></h3>
+      <p>Defnyddiwch y <a class="form-link" href="#">ffurflen awgrymiadau</a>. Mae gennych chi hefyd yr hawl i gwyno i Swyddfa'r Comisiynydd Gwybodaeth.
+        <span class="en">Use the <a class="form-link" href="#">suggestions form</a>. You also have the right to complain to the <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener">Information Commissioner's Office</a>.</span></p>
+    </section>
+
+    <p class="foot">Diweddarwyd · Updated: 17 Rhagfyr 2026</p>
+  </main>
+  <script>
+    (function () {
+      var S = window.SITE || {};
+      document.getElementById("owner-cy").textContent = "Mae'r wefan yn cael ei rhedeg gan " + (S.owner || "unigolyn") + ", yn wirfoddol a heb elw.";
+      document.getElementById("owner-en").textContent = "This site is run by " + (S.owner || "an individual") + " as a free, not-for-profit project.";
+      if (S.formUrl) {
+        [].forEach.call(document.querySelectorAll(".form-link"), function (a) {
+          a.href = S.formUrl; a.target = "_blank"; a.rel = "noopener";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
