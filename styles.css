@@ -174,8 +174,8 @@ ul.plain { padding-left: 1.1em; margin: 0; }
 ul.plain li { margin-bottom: 10px; }
 
 /* Suggestion and report links */
-.suggest { margin: 18px 0 6px; font-weight: 600; }
-.suggest a { color: var(--sea); }
+.suggest, .feedback-p { margin: 18px 0 6px; font-weight: 600; }
+.suggest a, .feedback-p a { color: var(--sea); }
 .report { margin: 6px 0 0; font-size: 0.78rem; }
 .report a { color: var(--muted); }
 .report a:hover, .report a:focus { color: var(--sea); }

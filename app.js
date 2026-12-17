@@ -248,5 +248,8 @@
   [].forEach.call(document.querySelectorAll(".form-link"), function (a) {
     a.href = S.formUrl; a.target = "_blank"; a.rel = "noopener";
   });
+  [].forEach.call(document.querySelectorAll(".feedback-link"), function (a) {
+    a.href = S.formFeedbackUrl || S.formUrl; a.target = "_blank"; a.rel = "noopener";
+  });
   [].forEach.call(document.querySelectorAll(".suggest, .form-only"), function (el) { el.hidden = false; });
 })();
