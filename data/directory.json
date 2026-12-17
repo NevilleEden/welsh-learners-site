@@ -500,6 +500,54 @@
       "checked": "2026-12-17",
       "blurb": "Chwilio am odlau: tua 81,000 o eiriau.",
       "blurbEn": "Find rhymes: about 81,000 words."
+    },
+    {
+      "name": "Hwyliaith",
+      "url": "https://hwyliaith.cymru/",
+      "type": "Conversation group",
+      "level": "Mynediad to Sylfaen",
+      "dialect": "Not stated",
+      "cost": "Paid",
+      "note": "Nia Llywelyn's Do and Say scheme: learning spoken Welsh through games and activities, no grammar drills. Family and community versions, Sam y Ci stories, and stays in West Wales using Welsh day to day.",
+      "format": "In person",
+      "status": "Active",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "Doctor Cymraeg books",
+      "url": "https://www.doctorcymraeg.com/",
+      "type": "Reader or book",
+      "level": "Mynediad to Canolradd",
+      "dialect": "Not stated",
+      "cost": "Paid",
+      "note": "Stephen Rule's practical books for learners, including 67 Favourite Welsh Verbs, 88 Favourite Welsh Adjectives and the story book Parsnips and Owls. His site also has an online beginners' course.",
+      "format": "Print",
+      "status": "Active",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "Garth Newydd immersion weekends",
+      "url": "https://paned.cymru/collections/welsh-days-out-and-courses",
+      "type": "Course",
+      "level": "All levels",
+      "dialect": "Not stated",
+      "cost": "Paid",
+      "note": "Residential Welsh-only weekends in a seven-bedroom house in Lampeter, run by Garth Newydd CIC, a non-profit. Themed weekends such as bread-baking and photography; ask Paned.Cymru about levels.",
+      "format": "In person, residential",
+      "status": "Active",
+      "checked": "2026-12-17"
+    },
+    {
+      "name": "Map of Welsh meet-ups",
+      "url": "https://www.google.com/maps/d/viewer?mid=12gf3J_4ozjROzhzuUbv_xip5VOfZNyc",
+      "type": "Conversation group",
+      "level": "All levels",
+      "dialect": "Not stated",
+      "cost": "Free",
+      "note": "Google map of local Welsh practice groups and Welsh-language events, kept by Paned.Cymru. Group organisers can send updates. Easier to use on a computer than a phone.",
+      "format": "Online map",
+      "status": "Active",
+      "checked": "2026-12-17"
     }
   ]
 }
