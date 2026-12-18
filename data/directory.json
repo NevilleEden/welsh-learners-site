@@ -764,6 +764,20 @@
       "checked": "2026-12-19",
       "noteCy": "Map o gigs a digwyddiadau byw Cymraeg ar draws Cymru, ar y we ac mewn ap.",
       "noteCyChecked": true
+    },
+    {
+      "name": "Handy Welsh (Facebook group)",
+      "url": "https://www.facebook.com/groups/355608202087160/",
+      "type": "Community online",
+      "level": "Mixed levels",
+      "dialect": "Not stated",
+      "cost": "Free",
+      "note": "Popular Facebook group run by Marcus Whitfield of Paned.Cymru and Garth Newydd. Every day or so, a Welsh saying you might not learn in class, picked up from TV or real life. Private group: you need a Facebook account and must ask to join.",
+      "format": "Online",
+      "status": "Active",
+      "checked": "2026-12-19",
+      "noteCy": "Grŵp Facebook gan Marcus Whitfield (Paned.Cymru). Bron bob dydd, mae dywediad Cymraeg o'r teledu neu o fywyd go iawn. Grŵp preifat: rhaid gofyn i ymuno.",
+      "noteCyChecked": true
     }
   ]
 }
