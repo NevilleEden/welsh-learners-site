@@ -535,7 +535,7 @@
     },
     {
       "name": "Idiomau Cymraeg",
-      "url": "https://idiomau-cymraeg.vercel.app",
+      "url": "https://idiomau.cymraegiadur.cymru",
       "type": "Own tool",
       "level": "Canolradd and beyond",
       "dialect": "Gogledd",
@@ -552,7 +552,7 @@
     },
     {
       "name": "Geirfa",
-      "url": "https://welsh-vocab-revision.vercel.app",
+      "url": "https://geirfa.cymraegiadur.cymru",
       "type": "Own tool",
       "level": "All levels",
       "dialect": "Mixed",
@@ -569,7 +569,7 @@
     },
     {
       "name": "Odliadur",
-      "url": "https://odliadur.vercel.app",
+      "url": "https://odliadur.cymraegiadur.cymru",
       "type": "Own tool",
       "level": "Canolradd and beyond",
       "dialect": "Standard",
