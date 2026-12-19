@@ -233,7 +233,6 @@
   if (SITE.name) {
     document.getElementById("site-title").textContent = SITE.name;
     document.getElementById("site-title-en").textContent = SITE.strapline + " · " + SITE.straplineEn;
-    document.title = SITE.name + " · " + SITE.straplineEn;
   }
 
   fetch("data/directory.json")

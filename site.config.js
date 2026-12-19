@@ -2,7 +2,7 @@
 // every page reads it from this one file.
 window.SITE = {
   // Leave empty while the name is pending: the strapline is shown instead.
-  name: "",
+  name: "Cymraegiadur",
   strapline: "Dy lwybr di i'r Gymraeg",
   straplineEn: "Your path into Welsh",
   // Named on the privacy page as the person who runs the site.
