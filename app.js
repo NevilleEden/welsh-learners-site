@@ -114,6 +114,10 @@
 
   function setDialect(v) {
     dialect = v;
+    document.getElementById("family-link").addEventListener("click", function () {
+      document.getElementById("f-for").value = "family";
+      render();
+    });
     document.querySelectorAll(".choice button").forEach(function (b) {
       b.setAttribute("aria-checked", b.dataset.dialect === v ? "true" : "false");
     });

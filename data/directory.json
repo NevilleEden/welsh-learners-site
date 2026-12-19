@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "entries": [
     {
       "name": "Learn Welsh (Dysgu Cymraeg)",
@@ -646,12 +646,12 @@
       "type": "Using Welsh",
       "level": "Mynediad to Sylfaen",
       "dialect": "Not stated",
-      "cost": "Paid",
-      "note": "Nia Llywelyn's Do and Say scheme: learning spoken Welsh through games and activities, no grammar drills. Family and community versions, Sam y Ci stories, and stays in West Wales using Welsh day to day.",
+      "cost": "Freemium",
+      "note": "Gwneud a Dweud (Do and Say), the scheme created by Nia Llywelyn and her father: learning everyday spoken Welsh through games and activities, with no grammar drills. Family and community versions, Sam y Ci stories, and stays in West Wales using Welsh day to day. Some resources on the site are free.",
       "format": "In person",
       "status": "Active",
-      "checked": "2026-12-17",
-      "noteCy": "Cynllun \"Do and Say\" gan Nia Llywelyn: dysgu siarad Cymraeg drwy gemau a gweithgareddau, heb ramadeg. Mae fersiwn i deuluoedd ac i gymunedau, straeon Sam y Ci, ac arosiadau yng Ngorllewin Cymru.",
+      "checked": "2026-12-20",
+      "noteCy": "Gwneud a Dweud: cynllun gan Nia Llywelyn a'i thad. Dysgu Cymraeg bob dydd drwy gemau a gweithgareddau, heb ramadeg. Mae fersiwn i deuluoedd ac i gymunedau, straeon Sam y Ci, ac arosiadau yng Ngorllewin Cymru. Mae rhai adnoddau am ddim ar y wefan.",
       "noteCyChecked": true,
       "for": [
         "family"
