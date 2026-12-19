@@ -13,7 +13,10 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Cyrsiau cenedlaethol, gan 10 darparwr. Am ddim i bobl 16–25 oed ac i staff addysg.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "for": [
+        "young"
+      ]
     },
     {
       "name": "SaySomethinginWelsh",
@@ -41,6 +44,40 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Cwrs am ddim i ddechreuwyr gan y Brifysgol Agored. Mae'n dysgu Cymraeg y De.",
+      "noteCyChecked": true
+    },
+    {
+      "name": "Work Welsh (Cymraeg Gwaith)",
+      "url": "https://learnwelsh.cymru/work-welsh/",
+      "type": "Course",
+      "level": "All levels",
+      "dialect": "Not stated",
+      "cost": "Free",
+      "note": "The National Centre's programme for learning and improving Welsh at work: fully funded courses that fit into the working week, through employers. Short online taster courses, some tailored to sectors such as health and care, are free for anyone.",
+      "format": "Online, in person",
+      "status": "Active",
+      "checked": "2026-12-19",
+      "for": [
+        "work"
+      ],
+      "noteCy": "Rhaglen y Ganolfan Genedlaethol i ddysgu a gwella Cymraeg yn y gwaith: cyrsiau am ddim drwy dy gyflogwr. Mae cyrsiau blasu byr ar-lein am ddim i bawb.",
+      "noteCyChecked": true
+    },
+    {
+      "name": "Free Welsh courses for 16–25s",
+      "url": "https://learnwelsh.cymru/16-25",
+      "type": "Course",
+      "level": "All levels",
+      "dialect": "Gogledd + De (choice)",
+      "cost": "Free",
+      "note": "Learn Welsh courses are free for anyone aged 16 to 25, at every level, daytime or evening, online or face to face.",
+      "format": "Online, in person",
+      "status": "Active",
+      "checked": "2026-12-19",
+      "for": [
+        "young"
+      ],
+      "noteCy": "Mae cyrsiau Dysgu Cymraeg am ddim i bawb rhwng 16 a 25 oed, ar bob lefel, yn ystod y dydd neu gyda'r nos, ar-lein neu wyneb yn wyneb.",
       "noteCyChecked": true
     },
     {
@@ -97,7 +134,10 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Canolfan iaith yn Llithfaen, ar Ben Llŷn. Cyrsiau wythnos, o Fynediad i Uwch. Gelli di aros yno neu deithio bob dydd. Mae cyrsiau am ddim i bobl sy'n gweithio yng Nghymru.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "for": [
+        "work"
+      ]
     },
     {
       "name": "Get Welsh Words",
@@ -153,7 +193,10 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Termau safonol o lawer o eiriaduron, mewn un chwiliad. Ar gyfer gwaith a Chymraeg technegol.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "for": [
+        "work"
+      ]
     },
     {
       "name": "Cysgliad (Cysill and Cysgeir)",
@@ -610,7 +653,9 @@
       "checked": "2026-12-17",
       "noteCy": "Cynllun \"Do and Say\" gan Nia Llywelyn: dysgu siarad Cymraeg drwy gemau a gweithgareddau, heb ramadeg. Mae fersiwn i deuluoedd ac i gymunedau, straeon Sam y Ci, ac arosiadau yng Ngorllewin Cymru.",
       "noteCyChecked": true,
-      "family": true
+      "for": [
+        "family"
+      ]
     },
     {
       "name": "Clwb Cwtsh",
@@ -623,9 +668,11 @@
       "format": "In person",
       "status": "Active",
       "checked": "2026-12-19",
-      "family": true,
       "noteCy": "Cyrsiau blasu am ddim, 8 wythnos, i rieni a gofalwyr plant bach. Geiriau, caneuon a gemau i'w defnyddio gyda dy blentyn. Gelli di ddod â'r plant hefyd.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "for": [
+        "family"
+      ]
     },
     {
       "name": "Learn Welsh: parents and carers",
@@ -638,9 +685,11 @@
       "format": "Online, in person",
       "status": "Active",
       "checked": "2026-12-19",
-      "family": true,
       "noteCy": "Tudalen y Ganolfan Genedlaethol i deuluoedd: cyrsiau Cymraeg yn y Cartref i rieni a gofalwyr sy'n dechrau, cyrsiau i rieni sy'n addysgu gartref, a chanllaw am ddim i addysg Gymraeg.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "for": [
+        "family"
+      ]
     },
     {
       "name": "Cymraeg i Blant (Mudiad Meithrin)",
@@ -653,9 +702,11 @@
       "format": "In person, online",
       "status": "Active",
       "checked": "2026-12-19",
-      "family": true,
       "noteCy": "Grwpiau am ddim bob wythnos i rieni newydd: tylino babi, ioga babi, a sesiynau hwiangerddi, stori ac arwyddo. Does dim angen siarad Cymraeg i ymuno.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "for": [
+        "family"
+      ]
     },
     {
       "name": "Cylch Ti a Fi (parent and toddler groups)",
@@ -668,9 +719,11 @@
       "format": "In person",
       "status": "Active",
       "checked": "2026-12-19",
-      "family": true,
       "noteCy": "Grwpiau rhieni a phlant bach Mudiad Meithrin: dros 500 drwy Gymru. Mae'r plant yn chwarae, canu a gwrando ar straeon yn Gymraeg. Croeso i bawb. Am ddim neu bunt neu ddwy bob tro.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "for": [
+        "family"
+      ]
     },
     {
       "name": "Doctor Cymraeg books",
