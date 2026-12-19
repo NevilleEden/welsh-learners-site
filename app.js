@@ -148,6 +148,7 @@
       labelled("Cost", "Cost", COST_CY[e.cost] || e.cost, COST_EN[e.cost], e.cost === "Free" ? " free" : "")
     ];
     if (e.type === "Own tool") tags.unshift('<span class="tag ours">Rhan o\'r wefan hon · Part of this site</span>');
+    if (e.family) tags.push('<span class="tag family">Teulu · Family</span>');
     if (e.beta) tags.push('<span class="tag warn">Fersiwn prawf · Beta</span>');
     if (e.status === "Needs check") tags.push('<span class="tag warn">Angen gwirio · Needs check</span>');
     if (e.status === "Frozen") tags.push('<span class="tag warn">Wedi\'i rewi · Not updated</span>');
@@ -165,11 +166,13 @@
     var type = document.getElementById("f-type").value;
     var level = document.getElementById("f-level").value;
     var cost = document.getElementById("f-cost").value;
+    var family = document.getElementById("f-family").checked;
 
     var shown = entries.filter(function (e) {
       if (!fitsDialect(e)) return false;
       if (type && e.type !== type) return false;
       if (cost && e.cost !== cost) return false;
+      if (family && !e.family) return false;
       if (level !== "" && e._levels.indexOf(Number(level)) < 0) return false;
       if (q && e._text.indexOf(q) < 0) return false;
       return true;
@@ -209,7 +212,7 @@
   function init(data) {
     entries = data.entries.map(function (e) {
       e._levels = levelsOf(e.level);
-      e._text = [e.name, e.note, e.noteCyChecked ? e.noteCy : "", e.type, TYPE_CY[e.type], e.format].join(" ").toLowerCase();
+      e._text = [e.name, e.note, e.noteCyChecked ? e.noteCy : "", e.type, TYPE_CY[e.type], e.format, e.family ? "teulu family plant children parents rhieni" : ""].join(" ").toLowerCase();
       return e;
     });
     renderTools();
@@ -218,7 +221,7 @@
     fillSelect("f-type", types, TYPE_CY);
     fillSelect("f-cost", ["Free", "Free for some", "Freemium", "Paid"], COST_CY);
 
-    ["q", "f-type", "f-level", "f-cost"].forEach(function (id) {
+    ["q", "f-type", "f-level", "f-cost", "f-family"].forEach(function (id) {
       document.getElementById(id).addEventListener("input", render);
     });
     document.querySelectorAll(".choice button").forEach(function (b) {
