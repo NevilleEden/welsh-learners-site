@@ -429,11 +429,11 @@
       "level": "All levels",
       "dialect": "Mixed",
       "cost": "Free",
-      "note": "S4C's free streaming service: S4C live, catch-up and box sets from the archive. Programmes have English subtitles, and many have Welsh subtitles, which help learners follow along. S4C programmes are also on BBC iPlayer.",
+      "note": "S4C's streaming service: S4C live, catch-up and box sets from the archive. Programmes have English subtitles, and many have Welsh subtitles, which help learners follow along. S4C programmes are also on BBC iPlayer. Free, but you need to register and sign in.",
       "format": "TV, online",
       "status": "Active",
       "checked": "2026-12-20",
-      "noteCy": "Gwasanaeth ffrydio am ddim S4C: S4C yn fyw, rhaglenni i ddal i fyny, a hen gyfresi. Mae isdeitlau Saesneg ar y rhaglenni, ac isdeitlau Cymraeg ar lawer ohonyn nhw. Mae rhaglenni S4C ar BBC iPlayer hefyd.",
+      "noteCy": "Gwasanaeth ffrydio S4C: S4C yn fyw, rhaglenni i ddal i fyny, a hen gyfresi. Mae isdeitlau Saesneg ar y rhaglenni, ac isdeitlau Cymraeg ar lawer ohonyn nhw. Mae rhaglenni S4C ar BBC iPlayer hefyd. Am ddim, ond rhaid cofrestru a mewngofnodi.",
       "noteCyChecked": true
     },
     {
@@ -443,11 +443,11 @@
       "level": "Canolradd and beyond",
       "dialect": "Gogledd",
       "cost": "Free",
-      "note": "S4C soap set in a harbour town on Anglesey and filmed around Menai Bridge: everyday northern Welsh. New episodes go online at 10am on the day of broadcast. Search for it on S4C Clic or BBC iPlayer, and watch with subtitles.",
+      "note": "S4C soap set in a harbour town on Anglesey and filmed around Menai Bridge: everyday northern Welsh. New episodes go online at 10am on the day of broadcast. Search for it on S4C Clic or BBC iPlayer, and watch with subtitles. S4C Clic needs a free account.",
       "format": "TV, online",
       "status": "Active",
       "checked": "2026-12-20",
-      "noteCy": "Opera sebon S4C ar Ynys Môn, wedi'i ffilmio o gwmpas Porthaethwy: Cymraeg bob dydd y Gogledd. Mae penodau newydd ar-lein am 10 y bore ar y diwrnod darlledu. Chwilia amdani ar S4C Clic neu BBC iPlayer.",
+      "noteCy": "Opera sebon S4C ar Ynys Môn, wedi'i ffilmio o gwmpas Porthaethwy: Cymraeg bob dydd y Gogledd. Mae penodau newydd ar-lein am 10 y bore ar y diwrnod darlledu. Chwilia amdani ar S4C Clic neu BBC iPlayer. Mae angen cyfrif am ddim ar S4C Clic.",
       "noteCyChecked": true
     },
     {
@@ -457,11 +457,11 @@
       "level": "Canolradd and beyond",
       "dialect": "De",
       "cost": "Free",
-      "note": "The BBC's longest-running soap, on air since 1974, set in Cwmderi, a fictional village in the Gwendraeth valley: everyday south-west Welsh. New episodes go online at 10am on the day of broadcast. Search for it on S4C Clic or BBC iPlayer, and watch with subtitles.",
+      "note": "The BBC's longest-running soap, on air since 1974, set in Cwmderi, a fictional village in the Gwendraeth valley: everyday south-west Welsh. New episodes go online at 10am on the day of broadcast. Search for it on S4C Clic or BBC iPlayer, and watch with subtitles. S4C Clic needs a free account.",
       "format": "TV, online",
       "status": "Active",
       "checked": "2026-12-20",
-      "noteCy": "Opera sebon hynaf y BBC, ers 1974, ym mhentref Cwmderi yng Nghwm Gwendraeth: Cymraeg bob dydd y De-orllewin. Mae penodau newydd ar-lein am 10 y bore ar y diwrnod darlledu. Chwilia amdani ar S4C Clic neu BBC iPlayer.",
+      "noteCy": "Opera sebon hynaf y BBC, ers 1974, ym mhentref Cwmderi yng Nghwm Gwendraeth: Cymraeg bob dydd y De-orllewin. Mae penodau newydd ar-lein am 10 y bore ar y diwrnod darlledu. Chwilia amdani ar S4C Clic neu BBC iPlayer. Mae angen cyfrif am ddim ar S4C Clic.",
       "noteCyChecked": true
     },
     {
@@ -471,11 +471,11 @@
       "level": "Mynediad and beyond",
       "dialect": "Mixed",
       "cost": "Free",
-      "note": "Well-known faces learn Welsh on a road trip around Wales, each with a Welsh-speaking mentor. Encouraging for beginners: six series since 2020. Search for it on S4C Clic; which series are available may vary.",
+      "note": "Well-known faces learn Welsh on a road trip around Wales, each with a Welsh-speaking mentor. Encouraging for beginners: six series since 2020. Search for it on S4C Clic; which series are available may vary. S4C Clic needs a free account.",
       "format": "TV, online",
       "status": "Active",
       "checked": "2026-12-20",
-      "noteCy": "Pobl enwog yn dysgu Cymraeg ar daith o gwmpas Cymru, gyda mentor sy'n siarad Cymraeg. Mae'n dda i ddechreuwyr: chwe chyfres ers 2020. Chwilia amdani ar S4C Clic.",
+      "noteCy": "Pobl enwog yn dysgu Cymraeg ar daith o gwmpas Cymru, gyda mentor sy'n siarad Cymraeg. Mae'n dda i ddechreuwyr: chwe chyfres ers 2020. Chwilia amdani ar S4C Clic. Mae angen cyfrif am ddim ar S4C Clic.",
       "noteCyChecked": true
     },
     {
@@ -647,6 +647,62 @@
       "noteCyChecked": true
     },
     {
+      "name": "Barddas",
+      "url": "https://www.barddas.cymru",
+      "type": "Literature and poetry",
+      "level": "Uwch and beyond",
+      "dialect": "Mixed",
+      "cost": "Paid",
+      "note": "Cymdeithas Barddas, the society for cerdd dafod (Welsh strict-metre poetry). It publishes the Barddas magazine and books of poetry, and runs events such as the Ymryson at the National Eisteddfod. The magazine is by subscription.",
+      "format": "Print, events",
+      "status": "Active",
+      "checked": "2026-12-20",
+      "noteCy": "Y Gymdeithas Gerdd Dafod. Mae'n cyhoeddi cylchgrawn Barddas a llyfrau barddoniaeth, ac yn trefnu digwyddiadau fel yr Ymryson yn yr Eisteddfod. Rhaid tanysgrifio i'r cylchgrawn.",
+      "noteCyChecked": true
+    },
+    {
+      "name": "Y Talwrn (Radio Cymru)",
+      "url": "https://www.bbc.co.uk/radiocymru",
+      "type": "Literature and poetry",
+      "level": "Uwch and beyond",
+      "dialect": "Mixed",
+      "cost": "Free",
+      "note": "Radio Cymru's long-running poetry contest: teams of poets compete through the year, with a final at the National Eisteddfod. A good way to hear cynghanedd read aloud. Search for Y Talwrn on BBC Sounds.",
+      "format": "Radio, online",
+      "status": "Active",
+      "checked": "2026-12-20",
+      "noteCy": "Cystadleuaeth farddoniaeth Radio Cymru: timau o feirdd yn cystadlu drwy'r flwyddyn, gyda rownd derfynol yn yr Eisteddfod. Ffordd dda o glywed cynghanedd yn uchel. Chwilia am Y Talwrn ar BBC Sounds.",
+      "noteCyChecked": true
+    },
+    {
+      "name": "Clywed Cynghanedd",
+      "url": "https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/cyflwyniad.html",
+      "type": "Literature and poetry",
+      "level": "Uwch and beyond",
+      "dialect": "Standard",
+      "cost": "Free",
+      "note": "Myrddin ap Dafydd's course in cynghanedd, free online in Welsh: lessons from the basics up to the cywydd and the englyn, with the stress on hearing cynghanedd rather than just counting rules. Published online by Geraint Jones (Gwasg Aredig).",
+      "format": "Online",
+      "status": "Active",
+      "checked": "2026-12-20",
+      "noteCy": "Cwrs cynghanedd Myrddin ap Dafydd, am ddim ar-lein yn Gymraeg: gwersi o'r dechrau hyd at y cywydd a'r englyn. Y glust sy'n bwysig, nid cyfrif rheolau yn unig.",
+      "noteCyChecked": true
+    },
+    {
+      "name": "Tŷ Newydd Writing Centre",
+      "url": "https://tynewydd.wales",
+      "type": "Literature and poetry",
+      "level": "Canolradd and beyond",
+      "dialect": "Mixed",
+      "cost": "Paid",
+      "note": "The National Writing Centre of Wales at Llanystumdwy, run by Literature Wales. Residential courses in Welsh and English, including cynghanedd courses and creative writing for Welsh learners at Canolradd level and above (from about £300). Check the programme for dates.",
+      "format": "In person, residential",
+      "status": "Active",
+      "checked": "2026-12-20",
+      "noteCy": "Canolfan Ysgrifennu Genedlaethol Cymru yn Llanystumdwy. Cyrsiau preswyl, gan gynnwys cyrsiau cynganeddu ac ysgrifennu creadigol i ddysgwyr lefel Canolradd ac uwch (o tua £300).",
+      "noteCyChecked": true
+    },
+    {
       "name": "Idiomau Cymraeg",
       "url": "https://idiomau.cymraegiadur.cymru",
       "type": "Own tool",
@@ -694,7 +750,8 @@
       "blurb": "Chwilio am odlau: tua 81,000 o eiriau.",
       "blurbEn": "Find rhymes: about 81,000 words.",
       "noteCy": "Ein teclyn odli i feirdd a chynghanedd. Teipia ddiwedd gair i weld pob gair sy'n odli: tua 81,000 o eiriau.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "alsoType": "Literature and poetry"
     },
     {
       "name": "Hwyliaith",

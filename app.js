@@ -16,6 +16,7 @@
     "Using Welsh": "Defnyddio'r Gymraeg",
     "Community online": "Cymuned ar-lein",
     "Dialect or reference": "Tafodiaith neu gyfeirlyfr",
+    "Literature and poetry": "Llenyddiaeth a barddoniaeth",
     "Own tool": "Ein hoffer ni"
   };
   // Colour family for each kind of resource (see styles.css).
@@ -24,7 +25,7 @@
     "Dictionary or tool": "dict", "Reader or book": "read", "Magazine or news": "read",
     "Podcast or radio": "listen", "TV or video": "listen",
     "Using Welsh": "talk", "Community online": "talk",
-    "Dialect or reference": "ref", "Own tool": "own"
+    "Dialect or reference": "ref", "Literature and poetry": "lit", "Own tool": "own"
   };
   var COST_CY = {
     "Free": "Am ddim",
@@ -154,6 +155,7 @@
       : esc(e.name);
     var tags = [
       '<span class="tag type">' + esc(TYPE_CY[e.type] || e.type) + "</span>",
+      e.alsoType ? '<span class="tag type">' + esc(TYPE_CY[e.alsoType] || e.alsoType) + "</span>" : "",
       labelled("Lefel", "Level", levelLabel(e.level)),
       labelled("Tafodiaith", "Dialect", DIALECT_CY[e.dialect] || e.dialect, DIALECT_EN[e.dialect]),
       labelled("Cost", "Cost", COST_CY[e.cost] || e.cost, COST_EN[e.cost], e.cost === "Free" ? " free" : "")
@@ -181,7 +183,7 @@
 
     var shown = entries.filter(function (e) {
       if (!fitsDialect(e)) return false;
-      if (type && e.type !== type) return false;
+      if (type && e.type !== type && e.alsoType !== type) return false;
       if (cost && e.cost !== cost) return false;
       if (forWho && (e.for || []).indexOf(forWho) < 0) return false;
       if (level !== "" && e._levels.indexOf(Number(level)) < 0) return false;
@@ -223,7 +225,7 @@
   function init(data) {
     entries = data.entries.map(function (e) {
       e._levels = levelsOf(e.level);
-      e._text = [e.name, e.note, e.noteCyChecked ? e.noteCy : "", e.type, TYPE_CY[e.type], e.format, (e.for || []).map(function (f) { return FOR_WORDS[f] || ""; }).join(" ")].join(" ").toLowerCase();
+      e._text = [e.name, e.note, e.noteCyChecked ? e.noteCy : "", e.type, TYPE_CY[e.type], e.alsoType || "", TYPE_CY[e.alsoType] || "", e.format, (e.for || []).map(function (f) { return FOR_WORDS[f] || ""; }).join(" ")].join(" ").toLowerCase();
       return e;
     });
     renderTools();

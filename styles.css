@@ -16,6 +16,7 @@
   --c-listen: #b83280;   --c-listen-bg: #fbe9f3;   /* foxglove */
   --c-talk: #4a5a6e;     --c-talk-bg: #e8ecf1;     /* slate */
   --c-ref: #8a6d3b;      --c-ref-bg: #f4efe4;      /* bracken */
+  --c-lit: #4f7a28;      --c-lit-bg: #edf4e4;      /* moss */
   --c-own: var(--dragon); --c-own-bg: var(--dragon-pale);
   --amber: #8a5a12; --amber-pale: #fbf0dc;
   --radius: 14px;
@@ -123,6 +124,7 @@ input, select {
 .k-listen { --accent: var(--c-listen); --accent-bg: var(--c-listen-bg); }
 .k-talk { --accent: var(--c-talk); --accent-bg: var(--c-talk-bg); }
 .k-ref { --accent: var(--c-ref); --accent-bg: var(--c-ref-bg); }
+.k-lit { --accent: var(--c-lit); --accent-bg: var(--c-lit-bg); }
 .k-own { --accent: var(--c-own); --accent-bg: var(--c-own-bg); border-color: var(--dragon); border-width: 2px; border-top-width: 5px; }
 .card h3 { font-size: 1.05rem; margin: 0; line-height: 1.3; }
 .card h3 a { text-decoration: none; color: var(--ink); }
