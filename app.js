@@ -171,7 +171,9 @@
       '<div class="tags">' + tags.join("") + "</div>" +
       noteHtml(e) +
       (e.url ? "" : '<span class="nolink">Dolen i ddod · Link coming</span>') +
-      '<p class="meta">' + esc(e.format) + " · " + meta + "</p>" + reportLink(e) + "</li>";
+      '<p class="meta">' + esc(e.format) + " · " + meta + "</p>" +
+      (e.buy ? '<p class="buy"><a href="' + esc(e.buy) + '" target="_blank" rel="noopener">Prynu\'r llyfr <span class="en">· Buy the book</span></a></p>' : "") +
+      reportLink(e) + "</li>";
   }
 
   function render() {

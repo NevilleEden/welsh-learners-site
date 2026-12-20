@@ -183,3 +183,6 @@ ul.plain li { margin-bottom: 10px; }
 .report { margin: 6px 0 0; font-size: 0.78rem; }
 .report a { color: var(--muted); }
 .report a:hover, .report a:focus { color: var(--sea); }
+
+.card .buy { margin: 0; font-size: 0.92rem; font-weight: 600; }
+.card .buy a { color: var(--accent); }
