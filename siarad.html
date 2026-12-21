@@ -28,6 +28,22 @@
     .first dt { font-weight: 700; }
     .first dd { margin: 0; color: var(--muted); }
     .first .tip { margin: 12px 0 0; font-size: 0.92rem; }
+    .phrases { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 12px; }
+    .phrases li { border-top: 1px solid var(--line); padding-top: 10px; }
+    .phrases .mean { margin: 0 0 6px; color: var(--muted); font-size: 0.92rem; }
+    .say { display: flex; align-items: center; gap: 10px; margin: 4px 0; }
+    .say button {
+      flex: none; width: 36px; height: 36px; border-radius: 50%; border: none; cursor: pointer;
+      background: var(--c-talk); color: #fff; font-size: 0.9rem; line-height: 1;
+    }
+    .say button[aria-busy="true"] { background: var(--sea); }
+    .say button:focus-visible { outline: 3px solid var(--sea); outline-offset: 2px; }
+    .say .rg { flex: none; width: 4.2em; font-size: 0.78rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .say .rg .en { display: block; font-weight: 400; text-transform: none; letter-spacing: 0; }
+    .say q { quotes: none; font-weight: 700; font-size: 1.05rem; }
+    .phrases .same { font-size: 0.82rem; color: var(--muted); margin: 2px 0 0 46px; }
+    .voice-note { font-size: 0.82rem; margin: 14px 0 0; }
+    .audio-err { color: var(--amber); font-size: 0.85rem; margin: 8px 0 0; }
     .why { margin: 0; font-size: 0.9rem; font-weight: 600; color: var(--c-talk); }
     .why .en { font-weight: 400; }
     .tag.conf { background: var(--c-talk-bg); color: var(--c-talk); font-weight: 600; }
@@ -86,13 +102,9 @@
     <section class="first" aria-labelledby="first-h">
       <h2 id="first-h">Y tro cyntaf? <span class="en">First time?</span></h2>
       <p class="en">Everyone at a learners' group was new once. These few phrases will carry you a long way.</p>
-      <dl>
-        <dt lang="cy">Dysgwr dw i.</dt><dd>I'm a learner.</dd>
-        <dt lang="cy">Wnei di siarad yn araf, plîs?</dt><dd>Will you speak slowly, please?</dd>
-        <dt lang="cy">Eto, plîs?</dt><dd>Again, please?</dd>
-        <dt lang="cy">Sori, dw i ddim yn deall.</dt><dd>Sorry, I don't understand.</dd>
-        <dt lang="cy">Be' ydy … yn Gymraeg?</dt><dd>What's … in Welsh? (north; in the south: <span lang="cy">Beth yw … yn Gymraeg?</span>)</dd>
-      </dl>
+      <p class="en">Tap ▶ to hear each phrase: the north version in a northern voice, the south version in a southern voice.</p>
+      <ul class="phrases" id="phrases"></ul>
+      <p class="voice-note en" id="voice-note">Lleisiau gan <a href="https://techiaith.cymru" target="_blank" rel="noopener">Uned Technolegau Iaith, Prifysgol Bangor</a> · Computer voices from Bangor University's Language Technologies Unit. They're synthetic, so listen to real speakers too.</p>
       <p class="tip en">Look out for the orange <strong>Iaith Gwaith</strong> speech-bubble badge: the person wearing it speaks Welsh and is happy for you to try.</p>
     </section>
   </main>
@@ -180,6 +192,52 @@
           render();
         });
       });
+    });
+
+
+    // "First time?" phrases, north and south, read by Bangor's speech service
+    // in a northern or southern voice (the same API Geirfa uses).
+    var PHRASES = [
+      { en: "I'm a learner.", gog: "Dysgwr dw i.", de: "Dysgwr ydw i." },
+      { en: "Will you speak more slowly, please?", gog: "Wnei di siarad yn arafach, plîs?", de: "Nei di siarad yn arafach, plîs?" },
+      { en: "Say that again, please?", gog: "Deuda hynna eto, plîs?", de: "Dwed hynna eto, plîs?" },
+      { en: "Sorry, I don't understand.", gog: "Sori, dw i ddim yn dallt.", de: "Sori, dw i ddim yn deall." },
+      { en: "What's that in Welsh?", gog: "Be ydy hwnna yn Gymraeg?", de: "Beth yw hwnna yn Gymraeg?" }
+    ];
+    var VOICE = { gog: "benyw-gogledd-pro", de: "benyw-deheuol-pro" };
+    var REGION = { gog: 'Gogledd <span class="en">North</span>', de: 'De <span class="en">South</span>' };
+    var current = null;
+
+    function sayRow(text, rg) {
+      return '<p class="say"><button type="button" data-say="' + esc(text) + '" data-rg="' + rg + '" aria-label="Gwrando · Listen (' + rg + '): ' + esc(text) + '">▶</button>' +
+        '<span class="rg">' + REGION[rg] + '</span><q lang="cy">' + esc(text) + "</q></p>";
+    }
+    document.getElementById("phrases").innerHTML = PHRASES.map(function (p) {
+      return '<li><p class="mean">' + esc(p.en) + "</p>" + sayRow(p.gog, "gog") + sayRow(p.de, "de") + "</li>";
+    }).join("");
+
+    document.getElementById("phrases").addEventListener("click", function (ev) {
+      var b = ev.target.closest("button[data-say]");
+      if (!b) return;
+      if (current) { current.pause(); }
+      document.querySelectorAll(".say button").forEach(function (o) { o.removeAttribute("aria-busy"); });
+      var old = document.querySelector(".audio-err"); if (old) old.remove();
+      var url = "https://api.techiaith.cymru/speak/v3/api/piper?text=" + encodeURIComponent(b.dataset.say) +
+        "&speaker_id=" + VOICE[b.dataset.rg] + "&model=cy";
+      var a = new Audio(url);
+      current = a;
+      b.setAttribute("aria-busy", "true");
+      function done() { b.removeAttribute("aria-busy"); }
+      function fail() {
+        done();
+        var p = document.createElement("p");
+        p.className = "audio-err";
+        p.textContent = "Methu chwarae'r sain: tria eto mewn munud · Couldn't play the audio: try again in a minute";
+        b.closest("li").appendChild(p);
+      }
+      a.onended = done;
+      a.onerror = fail;
+      a.play().catch(fail);
     });
 
     fetch("data/directory.json").then(function (r) { return r.json(); }).then(function (d) {
