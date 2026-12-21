@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "entries": [
     {
       "name": "Learn Welsh (Dysgu Cymraeg)",
@@ -977,6 +977,20 @@
       "status": "Active",
       "checked": "2026-12-19",
       "noteCy": "Erthyglau am ddim i ddysgwyr gan Golwg, gyda geiriadur ar y sgrin a newyddion yr wythnos gyda geirfa. Mae rhai erthyglau i danysgrifwyr.",
+      "noteCyChecked": true
+    },
+    {
+      "name": "Y Wennol",
+      "url": "https://wennol.cymru/",
+      "type": "Magazine or news",
+      "level": "Mixed levels",
+      "dialect": "Not stated",
+      "cost": "Free",
+      "note": "Y Wennol (The Swallow): a free monthly magazine of stories written by learners, as a PDF to read or download. The editor corrects every story before it goes in, and welcomes new writers: send in your own story and don't worry about mistakes, but please don't use Google Translate. Register to get each new issue by email; back issues are in the archive.",
+      "format": "Online (PDF)",
+      "status": "Active",
+      "checked": "2026-12-22",
+      "noteCy": "Cylchgrawn misol am ddim, gyda straeon gan ddysgwyr, mewn PDF. Mae'r golygydd yn cywiro pob stori. Anfona dy stori di: paid â phoeni am gamgymeriadau, ond paid â defnyddio Google Translate. Mae hen rifynnau yn yr archif.",
       "noteCyChecked": true
     },
     {
