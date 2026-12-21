@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="cy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Siarad · Ble i ymarfer siarad Cymraeg · Where to practise speaking Welsh · Cymraegiadur</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .preview { background: var(--amber-pale); color: var(--amber); font-size: 0.88rem; font-weight: 600; padding: 8px 20px; text-align: center; }
+    .back { display: inline-block; margin: 0 0 6px; color: #cfe3e6; font-size: 0.92rem; }
+    .q { margin: 22px 0 6px; }
+    .q h2 { font-size: 1.15rem; margin: 0 0 10px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chips button {
+      font: inherit; font-size: 0.95rem; padding: 9px 14px; border-radius: 999px; cursor: pointer;
+      border: 1.5px solid var(--c-talk); background: #fff; color: var(--ink);
+    }
+    .chips button .en { font-size: 0.85em; }
+    .chips button[aria-pressed="true"] { background: var(--c-talk); color: #fff; }
+    .chips button[aria-pressed="true"] .en { color: rgba(255,255,255,0.85); }
+    .chips button:focus-visible { outline: 3px solid var(--sea); outline-offset: 2px; }
+    .first { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--c-talk); border-radius: var(--radius); padding: 18px 20px; margin: 26px 0 10px; }
+    .first h2 { font-size: 1.15rem; margin: 0 0 8px; }
+    .first dl { margin: 10px 0 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; }
+    .first dt { font-weight: 700; }
+    .first dd { margin: 0; color: var(--muted); }
+    .first .tip { margin: 12px 0 0; font-size: 0.92rem; }
+    .why { margin: 0; font-size: 0.9rem; font-weight: 600; color: var(--c-talk); }
+    .why .en { font-weight: 400; }
+    .tag.conf { background: var(--c-talk-bg); color: var(--c-talk); font-weight: 600; }
+    .empty { color: var(--muted); }
+    @media (max-width: 560px) { .first dl { grid-template-columns: 1fr; gap: 2px; } .first dd { margin-bottom: 6px; } }
+  </style>
+</head>
+<body>
+  <p class="preview">Rhagolwg · Preview: dydy'r dudalen hon ddim ar yr hafan eto · this page isn't linked from the home page yet</p>
+
+  <header class="hero">
+    <div class="wrap">
+      <a class="back" href="/">← Cymraegiadur</a>
+      <h1>Siarad</h1>
+      <p class="en">Ble alla i ymarfer siarad? · Where can I practise speaking?</p>
+      <p class="intro">Siarad ydy'r cam anoddaf i lawer o ddysgwyr. Ateba dri chwestiwn i weld llefydd sy'n addas i ti, o sgwrs dawel ar-lein i benwythnos Cymraeg.</p>
+      <p class="intro en">Speaking is the hardest step for many learners. Answer three questions to see places that suit you, from a quiet chat online to a Welsh-only weekend.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="q" aria-labelledby="q1">
+      <h2 id="q1">1. Pa mor hyderus wyt ti? <span class="en">How confident are you?</span></h2>
+      <div class="chips" data-q="conf">
+        <button type="button" data-v="">Unrhyw <span class="en">Any</span></button>
+        <button type="button" data-v="nervous">Nerfus iawn <span class="en">Very nervous</span></button>
+        <button type="button" data-v="some">Yn barod i drio <span class="en">Ready to try</span></button>
+        <button type="button" data-v="happy">Hapus i sgwrsio <span class="en">Happy to chat</span></button>
+      </div>
+    </section>
+
+    <section class="q" aria-labelledby="q2">
+      <h2 id="q2">2. Ble? <span class="en">Where?</span></h2>
+      <div class="chips" data-q="where">
+        <button type="button" data-v="">Unrhyw le <span class="en">Anywhere</span></button>
+        <button type="button" data-v="online">Ar-lein <span class="en">Online</span></button>
+        <button type="button" data-v="local">Yn lleol <span class="en">Near me</span></button>
+        <button type="button" data-v="away">Aros i ffwrdd <span class="en">A stay away</span></button>
+      </div>
+    </section>
+
+    <section class="q" aria-labelledby="q3">
+      <h2 id="q3">3. Sut? <span class="en">How?</span></h2>
+      <div class="chips" data-q="how">
+        <button type="button" data-v="">Unrhyw ffordd <span class="en">Any way</span></button>
+        <button type="button" data-v="one">Un i un <span class="en">One to one</span></button>
+        <button type="button" data-v="group">Grŵp <span class="en">A group</span></button>
+        <button type="button" data-v="type">Teipio <span class="en">Typing</span></button>
+        <button type="button" data-v="event">Digwyddiad <span class="en">An event</span></button>
+      </div>
+    </section>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <ul class="cards" id="list"></ul>
+
+    <section class="first" aria-labelledby="first-h">
+      <h2 id="first-h">Y tro cyntaf? <span class="en">First time?</span></h2>
+      <p class="en">Everyone at a learners' group was new once. These few phrases will carry you a long way.</p>
+      <dl>
+        <dt lang="cy">Dysgwr dw i.</dt><dd>I'm a learner.</dd>
+        <dt lang="cy">Wnei di siarad yn araf, plîs?</dt><dd>Will you speak slowly, please?</dd>
+        <dt lang="cy">Eto, plîs?</dt><dd>Again, please?</dd>
+        <dt lang="cy">Sori, dw i ddim yn deall.</dt><dd>Sorry, I don't understand.</dd>
+        <dt lang="cy">Be' ydy … yn Gymraeg?</dt><dd>What's … in Welsh? (north; in the south: <span lang="cy">Beth yw … yn Gymraeg?</span>)</dd>
+      </dl>
+      <p class="tip en">Look out for the orange <strong>Iaith Gwaith</strong> speech-bubble badge: the person wearing it speaks Welsh and is happy for you to try.</p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p><a href="/">Cymraegiadur</a> · <a href="preifatrwydd.html">Preifatrwydd · Privacy</a></p>
+  </footer>
+
+  <script>
+  (function () {
+    // How each practice place fits the three questions, with a one-line "why".
+    // conf: nervous / some / happy; where: online / local / away; how: one / group / type / event
+    var FIT = {
+      "Sgwrs Dysgwyr Cymraeg (Discord)": { conf: ["nervous", "some"], where: ["online"], how: ["type", "group"],
+        cy: "Teipio, nid siarad: ffordd dawel i ddechrau.", en: "Typing, not talking: a quiet way to start." },
+      "r/learnwelsh": { conf: ["nervous"], where: ["online"], how: ["type"],
+        cy: "Gofyn cwestiynau heb siarad o gwbl.", en: "Ask questions without speaking at all." },
+      "Handy Welsh (Facebook group)": { conf: ["nervous", "some"], where: ["online"], how: ["type"],
+        cy: "Grŵp mawr a chyfeillgar i ddysgwyr.", en: "A big, friendly learners' group." },
+      "Hwyliaith": { conf: ["nervous", "some"], where: ["local", "away"], how: ["group"],
+        cy: "I bobl sy ddim yn hyderus i siarad.", en: "Made for people who lack confidence speaking." },
+      "Hapus i Siarad": { conf: ["nervous", "some"], where: ["local"], how: ["one"],
+        cy: "Sgwrs fer mewn siop: dim pwysau.", en: "A short chat in a shop: no pressure." },
+      "Cymdeithas Madog: Siop Siarad": { conf: ["some"], where: ["online"], how: ["group"],
+        cy: "Awr ar-lein, gyda grŵp ar dy lefel di.", en: "An hour online, with a group at your level." },
+      "u3a Welsh conversation": { conf: ["some"], where: ["online", "local"], how: ["group"],
+        cy: "Grwpiau bach, cyfeillgar.", en: "Small, friendly groups." },
+      "Sadwrn Siarad": { conf: ["some"], where: ["local"], how: ["group", "event"],
+        cy: "Diwrnod o siarad, gyda dysgwyr eraill.", en: "A day of speaking, with other learners." },
+      "Map of Welsh meet-ups": { conf: ["some", "happy"], where: ["local"], how: ["group"],
+        cy: "Chwilia am grŵp yn dy ardal di.", en: "Find a group in your area." },
+      "Gwynedd Welsh activities map": { conf: ["some", "happy"], where: ["local"], how: ["group", "event"],
+        cy: "Grwpiau a gweithgareddau yng Ngwynedd.", en: "Groups and activities in Gwynedd." },
+      "Mentrau Iaith": { conf: ["some", "happy"], where: ["local"], how: ["group", "event"],
+        cy: "Boreau coffi a theithiau cerdded lleol.", en: "Local coffee mornings and walks." },
+      "Siarad scheme": { conf: ["some", "happy"], where: ["local"], how: ["one"],
+        cy: "Siaradwr Cymraeg i ymarfer gyda ti, wyneb yn wyneb.", en: "A Welsh speaker to practise with, face to face." },
+      "Cylch Ti a Fi (parent and toddler groups)": { conf: ["nervous", "some"], where: ["local"], how: ["group"],
+        cy: "Gyda'r plant: does dim angen siarad Cymraeg.", en: "With the children: no Welsh needed." },
+      "awni": { conf: ["happy"], where: ["local"], how: ["event"],
+        cy: "Gigs a digwyddiadau: Cymraeg go iawn.", en: "Gigs and events: real Welsh in the wild." },
+      "Nant Gwrtheyrn": { conf: ["nervous", "some", "happy"], where: ["away"], how: ["group"],
+        cy: "Wythnos o Gymraeg ar Ben Llŷn.", en: "A week of Welsh on Llŷn." },
+      "Garth Newydd immersion weekends": { conf: ["happy"], where: ["away"], how: ["group"],
+        cy: "Penwythnos yn Gymraeg yn unig.", en: "A Welsh-only weekend." }
+    };
+    var CONF_LABEL = { nervous: "Nerfus · Nervous", some: "Yn barod i drio · Ready to try", happy: "Hapus i sgwrsio · Happy to chat" };
+    var state = { conf: "", where: "", how: "" };
+    var items = [];
+
+    function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+
+    function card(e) {
+      var f = e._fit;
+      var conf = f.conf.map(function (c) { return '<span class="tag conf">' + CONF_LABEL[c] + "</span>"; }).join("");
+      return '<li class="card k-talk">' +
+        '<h3><a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(e.name) + "</a></h3>" +
+        '<p class="why">' + esc(f.cy) + ' <span class="en">' + esc(f.en) + "</span></p>" +
+        '<div class="tags">' + conf + "</div>" +
+        (e.noteCy ? '<p class="note" lang="cy">' + esc(e.noteCy) + "</p>" : "") +
+        '<p class="note note-en en" lang="en">' + esc(e.note) + "</p>" +
+        '<p class="meta">' + esc(e.format) + " · " + esc(e.cost) + "</p></li>";
+    }
+
+    function render() {
+      var shown = items.filter(function (e) {
+        var f = e._fit;
+        return (!state.conf || f.conf.indexOf(state.conf) >= 0) &&
+               (!state.where || f.where.indexOf(state.where) >= 0) &&
+               (!state.how || f.how.indexOf(state.how) >= 0);
+      });
+      document.getElementById("list").innerHTML = shown.map(card).join("");
+      document.getElementById("count").innerHTML = shown.length
+        ? shown.length + " lle · " + shown.length + (shown.length === 1 ? " place" : " places")
+        : '<span class="empty">Dim byd eto: tria ateb gwahanol · Nothing yet: try a different answer</span>';
+    }
+
+    document.querySelectorAll(".chips").forEach(function (group) {
+      var key = group.dataset.q;
+      group.querySelectorAll("button").forEach(function (b) {
+        b.setAttribute("aria-pressed", b.dataset.v === "" ? "true" : "false");
+        b.addEventListener("click", function () {
+          state[key] = b.dataset.v;
+          group.querySelectorAll("button").forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+          render();
+        });
+      });
+    });
+
+    fetch("data/directory.json").then(function (r) { return r.json(); }).then(function (d) {
+      items = d.entries.filter(function (e) { return FIT[e.name]; })
+        .map(function (e) { e._fit = FIT[e.name]; return e; });
+      render();
+    });
+  })();
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
