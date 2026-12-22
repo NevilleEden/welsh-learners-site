@@ -13,10 +13,7 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Cyrsiau cenedlaethol, gan 10 darparwr. Am ddim i bobl 16–25 oed ac i staff addysg.",
-      "noteCyChecked": true,
-      "for": [
-        "young"
-      ]
+      "noteCyChecked": true
     },
     {
       "name": "SaySomethinginWelsh",
