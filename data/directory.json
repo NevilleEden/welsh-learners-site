@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "entries": [
     {
       "name": "Learn Welsh (Dysgu Cymraeg)",
@@ -613,6 +613,34 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Erthyglau cyfeillgar am idiomau, bratiaith a'r gwahaniaethau rhwng y Gogledd a'r De.",
+      "noteCyChecked": true
+    },
+    {
+      "name": "Yr Wyddor: Welsh alphabet sounds (WJEC)",
+      "url": "https://resource.download.wjec.co.uk/vtc/2016-17/16-17_1-44/website-cymraeg-o-ddydd-i-ddydd/eng/yr-wyddor/6a-yr-wyddor.html",
+      "type": "Dialect or reference",
+      "level": "Mynediad",
+      "dialect": "Not stated",
+      "cost": "Free",
+      "note": "Tap any of the 29 letters to hear its sound, then tap an example word. The page itself is in Welsh only.",
+      "format": "Online audio",
+      "status": "Active",
+      "checked": "2026-12-23",
+      "noteCy": "Clicia ar lythyren i glywed y sŵn, ac wedyn ar y gair enghreifftiol. Mae'r dudalen yn Gymraeg yn unig.",
+      "noteCyChecked": true
+    },
+    {
+      "name": "Yr Wyddor: alphabet guide (parallel.cymru)",
+      "url": "https://parallel.cymru/ask-dr-gramadeg-the-alphabet/",
+      "type": "Dialect or reference",
+      "level": "Mynediad",
+      "dialect": "Not stated",
+      "cost": "Free",
+      "note": "Bilingual guide with two recordings: the sounds of the letters, and their names. The written examples lean towards southern Welsh.",
+      "format": "Online audio",
+      "status": "Active",
+      "checked": "2026-12-23",
+      "noteCy": "Canllaw dwyieithog gyda dau recordiad: sŵn y llythrennau, ac enwau'r llythrennau. Mae'r enghreifftiau'n agosach at Gymraeg y De.",
       "noteCyChecked": true
     },
     {
