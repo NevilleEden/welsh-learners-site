@@ -186,3 +186,18 @@ ul.plain li { margin-bottom: 10px; }
 
 .card .buy { margin: 0; font-size: 0.92rem; font-weight: 600; }
 .card .buy a { color: var(--accent); }
+
+/* Section links in the hero, and the Siarad teaser on the home page */
+.pages { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 14px; }
+.pages a { color: #fff; text-decoration: none; font-weight: 600; font-size: 0.92rem; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.35); }
+.pages a .en { color: #cfe3e6; font-weight: 400; font-size: 0.9em; }
+.pages a[aria-current="page"] { background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.6); }
+.pages a:hover { background: rgba(255,255,255,0.12); }
+.teaser { display: grid; gap: 4px; margin: 26px 0 4px; padding: 16px 18px; border-radius: var(--radius); text-decoration: none; color: var(--ink);
+  background: var(--c-talk-bg); border: 1px solid var(--line); border-left: 5px solid var(--c-talk); }
+.teaser .t-h { font-weight: 700; font-size: 1.1rem; }
+.teaser .t-b { font-size: 0.95rem; }
+.teaser .t-b .en { display: block; font-size: 0.92em; }
+.teaser .t-go { font-weight: 700; color: var(--c-talk); }
+.teaser:hover .t-go { text-decoration: underline; }
+.teaser:focus-visible { outline: 3px solid var(--sea); outline-offset: 2px; }
