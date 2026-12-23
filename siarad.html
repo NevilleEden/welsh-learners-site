@@ -121,44 +121,9 @@
 
   <script>
   (function () {
-    // How each practice place fits the three questions, with a one-line "why".
+    // Which places appear here, and how they fit the three questions, is set by the
+    // "siarad" field on each entry in data/directory.json, so renaming an entry is safe.
     // conf: nervous / some / happy; where: online / local / away; how: one / group / type / event
-    var FIT = {
-      "Sgwrs Dysgwyr Cymraeg (Discord)": { conf: ["nervous", "some"], where: ["online"], how: ["type", "group"],
-        cy: "Teipio, nid siarad: ffordd dawel i ddechrau.", en: "Typing, not talking: a quiet way to start." },
-      "r/learnwelsh": { conf: ["nervous"], where: ["online"], how: ["type"],
-        cy: "Gofyn cwestiynau heb siarad o gwbl.", en: "Ask questions without speaking at all." },
-      "Handy Welsh (Facebook group)": { conf: ["nervous", "some"], where: ["online"], how: ["type"],
-        cy: "Grŵp mawr a chyfeillgar i ddysgwyr.", en: "A big, friendly learners' group." },
-      "Hwyliaith": { conf: ["nervous", "some"], where: ["local", "away"], how: ["group"],
-        cy: "I bobl sy ddim yn hyderus i siarad.", en: "Made for people who lack confidence speaking." },
-      "Hapus i Siarad": { conf: ["nervous", "some"], where: ["local"], how: ["one"],
-        cy: "Sgwrs fer mewn siop: dim pwysau.", en: "A short chat in a shop: no pressure." },
-      "Cymdeithas Madog: Siop Siarad": { conf: ["some"], where: ["online"], how: ["group"],
-        cy: "Awr ar-lein, gyda grŵp ar dy lefel di.", en: "An hour online, with a group at your level." },
-      "u3a Welsh conversation": { conf: ["some"], where: ["online", "local"], how: ["group"],
-        cy: "Grwpiau bach, cyfeillgar.", en: "Small, friendly groups." },
-      "Sadwrn Siarad": { conf: ["some"], where: ["local"], how: ["group", "event"],
-        cy: "Diwrnod o siarad, gyda dysgwyr eraill.", en: "A day of speaking, with other learners." },
-      "Map of Welsh meet-ups": { conf: ["some", "happy"], where: ["local"], how: ["group"],
-        cy: "Chwilia am grŵp yn dy ardal di.", en: "Find a group in your area." },
-      "Gwynedd Welsh activities map": { conf: ["some", "happy"], where: ["local"], how: ["group", "event"],
-        cy: "Grwpiau a gweithgareddau yng Ngwynedd.", en: "Groups and activities in Gwynedd." },
-      "Mentrau Iaith": { conf: ["some", "happy"], where: ["local"], how: ["group", "event"],
-        cy: "Boreau coffi a theithiau cerdded lleol.", en: "Local coffee mornings and walks." },
-      "Siarad scheme": { conf: ["some", "happy"], where: ["local"], how: ["one"],
-        cy: "Siaradwr Cymraeg i ymarfer gyda ti, wyneb yn wyneb.", en: "A Welsh speaker to practise with, face to face." },
-      "Cylch Ti a Fi (parent and toddler groups)": { conf: ["nervous", "some"], where: ["local"], how: ["group"],
-        cy: "Gyda'r plant: does dim angen siarad Cymraeg.", en: "With the children: no Welsh needed." },
-      "Y Wennol": { conf: ["nervous", "some"], where: ["online"], how: ["type"],
-        cy: "Ysgrifennu stori: dim pwysau sgwrs.", en: "Write a story: none of the pressure of a conversation." },
-      "awni": { conf: ["happy"], where: ["local"], how: ["event"],
-        cy: "Gigs a digwyddiadau: Cymraeg go iawn.", en: "Gigs and events: real Welsh in the wild." },
-      "Nant Gwrtheyrn": { conf: ["nervous", "some", "happy"], where: ["away"], how: ["group"],
-        cy: "Wythnos o Gymraeg ar Ben Llŷn.", en: "A week of Welsh on Llŷn." },
-      "Garth Newydd immersion weekends": { conf: ["happy"], where: ["away"], how: ["group"],
-        cy: "Penwythnos yn Gymraeg yn unig.", en: "A Welsh-only weekend." }
-    };
     var CONF_LABEL = { nervous: "Nerfus · Nervous", some: "Yn barod i drio · Ready to try", happy: "Hapus i sgwrsio · Happy to chat" };
     var state = { conf: "", where: "", how: "" };
     var items = [];
@@ -252,12 +217,12 @@
       var dia = "";
       try { dia = localStorage.getItem("tafodiaith") || ""; } catch (err) { /* ignore */ }
       items = d.entries.filter(function (e) {
-          if (!FIT[e.name]) return false;
+          if (!e.siarad) return false;
           if (dia === "gog" && e.dialect === "De") return false;
           if (dia === "de" && e.dialect === "Gogledd") return false;
           return true;
         })
-        .map(function (e) { e._fit = FIT[e.name]; return e; });
+        .map(function (e) { e._fit = e.siarad; return e; });
       render();
     });
   })();

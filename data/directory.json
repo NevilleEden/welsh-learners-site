@@ -134,7 +134,22 @@
       "noteCyChecked": true,
       "for": [
         "work"
-      ]
+      ],
+      "siarad": {
+        "conf": [
+          "nervous",
+          "some",
+          "happy"
+        ],
+        "where": [
+          "away"
+        ],
+        "how": [
+          "group"
+        ],
+        "cy": "Wythnos o Gymraeg ar Ben Llŷn.",
+        "en": "A week of Welsh on Llŷn."
+      }
     },
     {
       "name": "Get Welsh Words",
@@ -487,7 +502,22 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Mentrau lleol sy'n trefnu boreau coffi, teithiau cerdded a sgyrsiau. Chwilia am Fenter dy sir.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "some",
+          "happy"
+        ],
+        "where": [
+          "local"
+        ],
+        "how": [
+          "group",
+          "event"
+        ],
+        "cy": "Boreau coffi a theithiau cerdded lleol.",
+        "en": "Local coffee mornings and walks."
+      }
     },
     {
       "name": "Hapus i Siarad",
@@ -501,7 +531,21 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Siopau a busnesau sy'n hapus i siarad Cymraeg gyda dysgwyr. Mae map ar y dudalen.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "nervous",
+          "some"
+        ],
+        "where": [
+          "local"
+        ],
+        "how": [
+          "one"
+        ],
+        "cy": "Sgwrs fer mewn siop: dim pwysau.",
+        "en": "A short chat in a shop: no pressure."
+      }
     },
     {
       "name": "Sadwrn Siarad",
@@ -515,7 +559,21 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Gweithdai siarad ar ddydd Sadwrn gan Dysgu Cymraeg, mewn llefydd ar draws Cymru.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "some"
+        ],
+        "where": [
+          "local"
+        ],
+        "how": [
+          "group",
+          "event"
+        ],
+        "cy": "Diwrnod o siarad, gyda dysgwyr eraill.",
+        "en": "A day of speaking, with other learners."
+      }
     },
     {
       "name": "Gwynedd Welsh activities map",
@@ -529,7 +587,22 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Map gan y Cyngor o grwpiau a gweithgareddau Cymraeg yng Ngwynedd.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "some",
+          "happy"
+        ],
+        "where": [
+          "local"
+        ],
+        "how": [
+          "group",
+          "event"
+        ],
+        "cy": "Grwpiau a gweithgareddau yng Ngwynedd.",
+        "en": "Groups and activities in Gwynedd."
+      }
     },
     {
       "name": "Cymdeithas Madog: Siop Siarad",
@@ -543,7 +616,20 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Awr o sgwrsio ar-lein bob mis, am ddim, ar dair lefel. Siaradwr rhugl sy'n arwain pob grŵp. Gan Gymdeithas Madog, yng Ngogledd America.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "some"
+        ],
+        "where": [
+          "online"
+        ],
+        "how": [
+          "group"
+        ],
+        "cy": "Awr ar-lein, gyda grŵp ar dy lefel di.",
+        "en": "An hour online, with a group at your level."
+      }
     },
     {
       "name": "u3a Welsh conversation",
@@ -557,7 +643,21 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Grwpiau Cymraeg i aelodau u3a, gan gynnwys grwpiau ar-lein os nad oes grŵp lleol.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "some"
+        ],
+        "where": [
+          "online",
+          "local"
+        ],
+        "how": [
+          "group"
+        ],
+        "cy": "Grwpiau bach, cyfeillgar.",
+        "en": "Small, friendly groups."
+      }
     },
     {
       "name": "Sgwrs Dysgwyr Cymraeg (Discord)",
@@ -571,7 +671,22 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Gweinydd Discord i ddysgwyr, ar gyfer sgwrsio ac ymarfer.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "nervous",
+          "some"
+        ],
+        "where": [
+          "online"
+        ],
+        "how": [
+          "type",
+          "group"
+        ],
+        "cy": "Teipio, nid siarad: ffordd dawel i ddechrau.",
+        "en": "Typing, not talking: a quiet way to start."
+      }
     },
     {
       "name": "r/learnwelsh",
@@ -585,7 +700,20 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Cymuned ar Reddit ar gyfer cwestiynau ac adnoddau.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "nervous"
+        ],
+        "where": [
+          "online"
+        ],
+        "how": [
+          "type"
+        ],
+        "cy": "Gofyn cwestiynau heb siarad o gwbl.",
+        "en": "Ask questions without speaking at all."
+      }
     },
     {
       "name": "The dialects of Welsh (People's Collection)",
@@ -808,7 +936,22 @@
       "noteCyChecked": true,
       "for": [
         "family"
-      ]
+      ],
+      "siarad": {
+        "conf": [
+          "nervous",
+          "some"
+        ],
+        "where": [
+          "local",
+          "away"
+        ],
+        "how": [
+          "group"
+        ],
+        "cy": "I bobl sy ddim yn hyderus i siarad.",
+        "en": "Made for people who lack confidence speaking."
+      }
     },
     {
       "name": "Clwb Cwtsh",
@@ -876,7 +1019,21 @@
       "noteCyChecked": true,
       "for": [
         "family"
-      ]
+      ],
+      "siarad": {
+        "conf": [
+          "nervous",
+          "some"
+        ],
+        "where": [
+          "local"
+        ],
+        "how": [
+          "group"
+        ],
+        "cy": "Gyda'r plant: does dim angen siarad Cymraeg.",
+        "en": "With the children: no Welsh needed."
+      }
     },
     {
       "name": "Doctor Cymraeg books",
@@ -904,7 +1061,20 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Penwythnosau Cymraeg yn unig, mewn tŷ yn Llanbedr Pont Steffan: coginio, cymdeithasu a digwyddiadau lleol. Cwmni dielw sy'n eu rhedeg. Mwy o wybodaeth am lefelau: Paned.Cymru.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "happy"
+        ],
+        "where": [
+          "away"
+        ],
+        "how": [
+          "group"
+        ],
+        "cy": "Penwythnos yn Gymraeg yn unig.",
+        "en": "A Welsh-only weekend."
+      }
     },
     {
       "name": "Map of Welsh meet-ups",
@@ -918,7 +1088,21 @@
       "status": "Active",
       "checked": "2026-12-17",
       "noteCy": "Map Google o grwpiau ymarfer Cymraeg a digwyddiadau Cymraeg, gan Paned.Cymru. Mae'n haws ei ddefnyddio ar gyfrifiadur nag ar ffôn.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "some",
+          "happy"
+        ],
+        "where": [
+          "local"
+        ],
+        "how": [
+          "group"
+        ],
+        "cy": "Chwilia am grŵp yn dy ardal di.",
+        "en": "Find a group in your area."
+      }
     },
     {
       "name": "Siarad scheme",
@@ -932,7 +1116,21 @@
       "status": "Active",
       "checked": "2026-12-19",
       "noteCy": "Mae Dysgu Cymraeg yn dod o hyd i siaradwr Cymraeg yn dy ardal di, i ymarfer wyneb yn wyneb. I ddysgwyr Canolradd ac uwch.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "some",
+          "happy"
+        ],
+        "where": [
+          "local"
+        ],
+        "how": [
+          "one"
+        ],
+        "cy": "Siaradwr Cymraeg i ymarfer gyda ti, wyneb yn wyneb.",
+        "en": "A Welsh speaker to practise with, face to face."
+      }
     },
     {
       "name": "Learn Welsh: Useful Resources library",
@@ -1016,7 +1214,21 @@
       "status": "Active",
       "checked": "2026-12-22",
       "noteCy": "Cylchgrawn misol am ddim, gyda straeon gan ddysgwyr, mewn PDF. Mae'r golygydd yn cywiro pob stori. Anfona dy stori di: paid â phoeni am gamgymeriadau, ond paid â defnyddio Google Translate. Mae hen rifynnau yn yr archif.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "nervous",
+          "some"
+        ],
+        "where": [
+          "online"
+        ],
+        "how": [
+          "type"
+        ],
+        "cy": "Ysgrifennu stori: dim pwysau sgwrs.",
+        "en": "Write a story: none of the pressure of a conversation."
+      }
     },
     {
       "name": "Papurau bro (community newspapers)",
@@ -1058,7 +1270,20 @@
       "status": "Active",
       "checked": "2026-12-19",
       "noteCy": "Map o gigs a digwyddiadau byw Cymraeg ar draws Cymru, ar y we ac mewn ap.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "happy"
+        ],
+        "where": [
+          "local"
+        ],
+        "how": [
+          "event"
+        ],
+        "cy": "Gigs a digwyddiadau: Cymraeg go iawn.",
+        "en": "Gigs and events: real Welsh in the wild."
+      }
     },
     {
       "name": "Handy Welsh (Facebook group)",
@@ -1072,7 +1297,21 @@
       "status": "Active",
       "checked": "2026-12-19",
       "noteCy": "Grŵp Facebook gyda bron i 12,000 o aelodau, gan Marcus Whitfield (Paned.Cymru). Bron bob dydd, mae dywediad Cymraeg o'r teledu neu o fywyd go iawn. Grŵp preifat: rhaid gofyn i ymuno.",
-      "noteCyChecked": true
+      "noteCyChecked": true,
+      "siarad": {
+        "conf": [
+          "nervous",
+          "some"
+        ],
+        "where": [
+          "online"
+        ],
+        "how": [
+          "type"
+        ],
+        "cy": "Grŵp mawr a chyfeillgar i ddysgwyr.",
+        "en": "A big, friendly learners' group."
+      }
     }
   ]
 }
