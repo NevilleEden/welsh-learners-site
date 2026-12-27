@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "entries": [
     {
       "name": "Learn Welsh (Dysgu Cymraeg)",
@@ -446,6 +446,21 @@
       "status": "Active",
       "checked": "2026-12-20",
       "noteCy": "Gwasanaeth ffrydio S4C: S4C yn fyw, rhaglenni i ddal i fyny, a hen gyfresi. Mae isdeitlau Saesneg ar y rhaglenni, ac isdeitlau Cymraeg ar lawer ohonyn nhw. Mae rhaglenni S4C ar BBC iPlayer hefyd. Am ddim, ond rhaid cofrestru a mewngofnodi.",
+      "noteCyChecked": true
+    },
+    {
+      "name": "ClicCymraeg (for S4C Clic)",
+      "url": "https://cliccymraeg.reillyfeatherstone.com/",
+      "type": "Dictionary or tool",
+      "alsoType": "TV or video",
+      "level": "All levels",
+      "dialect": "Not stated",
+      "cost": "Free",
+      "note": "Browser extension by Reilly Featherstone, who is learning Welsh. Hover over a word in the Welsh subtitles on S4C Clic to see its English meaning; it recognises mutations and many verb forms. You can also show Welsh and English subtitles together, where S4C provides both. Computer only, in Chrome, Edge or Brave. You need a free S4C Clic account.",
+      "format": "Browser extension",
+      "status": "Active",
+      "checked": "2026-12-28",
+      "noteCy": "Estyniad i'r porwr gan Reilly Featherstone, sy'n dysgu Cymraeg. Symuda'r llygoden dros air yn yr isdeitlau Cymraeg ar S4C Clic i weld yr ystyr yn Saesneg. Mae'n nabod treigladau a llawer o ffurfiau berfau. Ar gyfrifiadur yn unig, gyda Chrome, Edge neu Brave. Mae angen cyfrif am ddim ar S4C Clic.",
       "noteCyChecked": true
     },
     {
