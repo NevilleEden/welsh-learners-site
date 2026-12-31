@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "entries": [
     {
       "name": "Learn Welsh (Dysgu Cymraeg)",
@@ -1271,6 +1271,20 @@
       "status": "Active",
       "checked": "2026-12-19",
       "noteCy": "Cwis bob dydd gan S4C: 10 cwestiwn, mor gyflym ag sy'n bosib. Mae gwobrau hefyd.",
+      "noteCyChecked": true
+    },
+    {
+      "name": "Scramair",
+      "url": "https://dpdigitalonline.wales/pages/apps/scramair/",
+      "type": "App",
+      "level": "Mixed levels",
+      "dialect": "Not stated",
+      "cost": "Freemium",
+      "note": "Daily word game made by a Welsh learner. Rearrange the letters to make Welsh words, then tap a word to see its meaning, root form and mutation. The app can be used in Welsh or English. For iPhone, iPad and Android. Free with adverts; a one-off payment removes them and adds full audio.",
+      "format": "App",
+      "status": "Active",
+      "checked": "2026-12-31",
+      "noteCy": "Gêm eiriau bob dydd gan ddysgwr Cymraeg. Aildrefna'r llythrennau i wneud geiriau Cymraeg, wedyn tapia air i weld yr ystyr, y gwreiddyn a'r treiglad. Mae'r ap ar gael yn Gymraeg neu yn Saesneg. Ar gyfer iPhone, iPad ac Android. Am ddim gyda hysbysebion; mae un taliad yn cael gwared arnyn nhw ac yn ychwanegu sain lawn.",
       "noteCyChecked": true
     },
     {
