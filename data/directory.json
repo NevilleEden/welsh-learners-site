@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "entries": [
     {
       "name": "Learn Welsh (Dysgu Cymraeg)",
@@ -44,20 +44,20 @@
       "noteCyChecked": true
     },
     {
-      "name": "Work Welsh (Cymraeg Gwaith)",
-      "url": "https://learnwelsh.cymru/work-welsh/",
+      "name": "Learn Welsh at work",
+      "url": "https://www.learnwelsh.cymru/workforces/services-for-the-workforce/",
       "type": "Course",
       "level": "All levels",
       "dialect": "Not stated",
-      "cost": "Free",
-      "note": "The National Centre's programme for learning and improving Welsh at work: fully funded courses that fit into the working week, through employers. Short online taster courses, some tailored to sectors such as health and care, are free for anyone.",
+      "cost": "Free for some",
+      "note": "The National Centre for Learning Welsh's pathway for learning Welsh at work: short online self-study courses that start with tasters, tutor-led courses, and five-day residential courses at Nant Gwrtheyrn.",
       "format": "Online, in person",
       "status": "Active",
-      "checked": "2026-12-19",
+      "checked": "2027-01-02",
       "for": [
         "work"
       ],
-      "noteCy": "Rhaglen y Ganolfan Genedlaethol i ddysgu a gwella Cymraeg yn y gwaith: cyrsiau am ddim drwy dy gyflogwr. Mae cyrsiau blasu byr ar-lein am ddim i bawb.",
+      "noteCy": "Llwybr y Ganolfan Dysgu Cymraeg Genedlaethol i ddysgu Cymraeg yn y gwaith: cyrsiau byr ar-lein i'w dilyn ar dy ben dy hun, gan ddechrau gyda chyrsiau blasu, cyrsiau gyda thiwtor, a chyrsiau preswyl pum diwrnod yn Nant Gwrtheyrn.",
       "noteCyChecked": true
     },
     {
@@ -318,7 +318,7 @@
       "note": "BBC's Welsh-language news site.",
       "format": "Online",
       "status": "Active",
-      "checked": "2026-12-17",
+      "checked": "2027-01-02",
       "noteCy": "Newyddion yn Gymraeg gan y BBC.",
       "noteCyChecked": true
     },
@@ -337,31 +337,17 @@
       "noteCyChecked": true
     },
     {
-      "name": "Pigion: Highlights for Welsh Learners",
+      "name": "Y Podlediad Dysgu Cymraeg (BBC Radio Cymru)",
       "url": "https://www.bbc.co.uk/sounds/series/p02nrvyj",
       "type": "Podcast or radio",
       "level": "Canolradd and beyond",
       "dialect": "Mixed",
       "cost": "Free",
-      "note": "Monthly highlights from BBC Radio Cymru for learners and new speakers, with vocabulary help. On BBC Sounds as Y Podlediad Dysgu Cymraeg.",
+      "note": "The BBC's podcast feed for Welsh learners and new speakers, with over 400 episodes. The highlight is Pigion: a monthly round-up of the best of Radio Cymru's programmes, with key words and phrases explained along the way. Other series include Agor y Drws with Nia Parry. Free on BBC Sounds.",
       "format": "Podcast",
       "status": "Active",
-      "checked": "2026-12-17",
-      "noteCy": "Darnau gorau'r mis o Radio Cymru, i ddysgwyr, gyda geirfa. Ar BBC Sounds: Y Podlediad Dysgu Cymraeg.",
-      "noteCyChecked": true
-    },
-    {
-      "name": "Pont (Radio Cymru)",
-      "url": "https://www.bbc.co.uk/sounds/series/p02nrvyj",
-      "type": "Podcast or radio",
-      "level": "Canolradd and beyond",
-      "dialect": "Mixed",
-      "cost": "Free",
-      "note": "Conversations with new Welsh speakers about learning and using the language. In the same BBC Sounds feed as Pigion.",
-      "format": "Podcast",
-      "status": "Active",
-      "checked": "2026-12-17",
-      "noteCy": "Sgyrsiau gyda siaradwyr Cymraeg newydd am ddysgu a defnyddio'r iaith. Ar BBC Sounds, gyda Phigion.",
+      "checked": "2027-01-02",
+      "noteCy": "Podlediad y BBC i ddysgwyr a siaradwyr Cymraeg newydd, gyda dros 400 o benodau. Yr uchafbwynt ydy Pigion: detholiad misol o raglenni gorau Radio Cymru, gyda geiriau ac ymadroddion pwysig yn cael eu hesbonio. Mae cyfresi eraill hefyd, fel Agor y Drws gyda Nia Parry. Am ddim ar BBC Sounds.",
       "noteCyChecked": true
     },
     {
@@ -374,7 +360,7 @@
       "note": "Everyday Welsh radio: speech, music and regional voices.",
       "format": "Radio, online",
       "status": "Active",
-      "checked": "2026-12-17",
+      "checked": "2027-01-02",
       "noteCy": "Radio Cymraeg bob dydd: sgwrs, cerddoriaeth a lleisiau o bob rhan o Gymru.",
       "noteCyChecked": true
     },
@@ -416,22 +402,22 @@
       "note": "S4C's learners' pages: where to start, how subtitles work, short YouTube videos marked by level, and a monthly bilingual newsletter. Programmes are on S4C Clic and BBC iPlayer.",
       "format": "Online",
       "status": "Active",
-      "checked": "2026-12-17",
+      "checked": "2027-01-02",
       "noteCy": "Tudalennau S4C i ddysgwyr: ble i ddechrau, sut mae isdeitlau'n gweithio, fideos byr ar gyfer pob lefel, a chylchlythyr bob mis. Mae'r rhaglenni ar S4C Clic a BBC iPlayer.",
       "noteCyChecked": true
     },
     {
-      "name": "Newyddion S4C with Welsh subtitles",
+      "name": "Newyddion S4C",
       "url": "https://newyddion.s4c.cymru/",
       "type": "TV or video",
       "level": "Canolradd and beyond",
       "dialect": "Standard",
       "cost": "Free",
-      "note": "S4C's news website and app, with a Dysgu Cymraeg tab giving extra help for learners.",
+      "note": "S4C's Welsh-language news website and app. Good practice once you're comfortable reading everyday Welsh, and some videos have Welsh subtitles. Its Dysgu Cymraeg section collects stories about learning Welsh.",
       "format": "TV, online",
       "status": "Active",
-      "checked": "2026-12-17",
-      "noteCy": "Newyddion S4C ar y we ac mewn ap. Mae tab Dysgu Cymraeg gyda help i ddysgwyr.",
+      "checked": "2027-01-02",
+      "noteCy": "Gwefan ac ap newyddion Cymraeg S4C. Ymarfer da pan wyt ti'n gyfforddus yn darllen Cymraeg bob dydd, ac mae isdeitlau Cymraeg ar rai fideos. Mae'r adran Dysgu Cymraeg yn casglu straeon am ddysgu Cymraeg.",
       "noteCyChecked": true
     },
     {
@@ -444,7 +430,7 @@
       "note": "S4C's streaming service: S4C live, catch-up and box sets from the archive. Programmes have English subtitles, and many have Welsh subtitles, which help learners follow along. S4C programmes are also on BBC iPlayer. Free, but you need to register and sign in.",
       "format": "TV, online",
       "status": "Active",
-      "checked": "2026-12-20",
+      "checked": "2027-01-02",
       "noteCy": "Gwasanaeth ffrydio S4C: S4C yn fyw, rhaglenni i ddal i fyny, a hen gyfresi. Mae isdeitlau Saesneg ar y rhaglenni, ac isdeitlau Cymraeg ar lawer ohonyn nhw. Mae rhaglenni S4C ar BBC iPlayer hefyd. Am ddim, ond rhaid cofrestru a mewngofnodi.",
       "noteCyChecked": true
     },
@@ -465,44 +451,44 @@
     },
     {
       "name": "Rownd a Rownd (S4C soap)",
-      "url": "https://www.s4c.cymru/clic",
+      "url": "https://www.s4c.cymru/clic/programme/950575422",
       "type": "TV or video",
       "level": "Canolradd and beyond",
       "dialect": "Gogledd",
       "cost": "Free",
-      "note": "S4C soap set in a harbour town on Anglesey and filmed around Menai Bridge: everyday northern Welsh. New episodes go online at 10am on the day of broadcast. Search for it on S4C Clic or BBC iPlayer, and watch with subtitles. S4C Clic needs a free account.",
+      "note": "S4C soap set in a harbour town on Anglesey and filmed around Menai Bridge: everyday northern Welsh. New episodes go online at 10am on the day of broadcast. Watch on S4C Clic, with Welsh or English subtitles. S4C Clic needs a free account.",
       "format": "TV, online",
       "status": "Active",
-      "checked": "2026-12-20",
-      "noteCy": "Opera sebon S4C ar Ynys Môn, wedi'i ffilmio o gwmpas Porthaethwy: Cymraeg bob dydd y Gogledd. Mae penodau newydd ar-lein am 10 y bore ar y diwrnod darlledu. Chwilia amdani ar S4C Clic neu BBC iPlayer. Mae angen cyfrif am ddim ar S4C Clic.",
+      "checked": "2027-01-02",
+      "noteCy": "Opera sebon S4C ar Ynys Môn, wedi'i ffilmio o gwmpas Porthaethwy: Cymraeg bob dydd y Gogledd. Mae penodau newydd ar-lein am 10 y bore ar y diwrnod darlledu. Gwylia ar S4C Clic, gydag isdeitlau Cymraeg neu Saesneg. Mae angen cyfrif am ddim ar S4C Clic.",
       "noteCyChecked": true
     },
     {
       "name": "Pobol y Cwm (S4C soap)",
-      "url": "https://www.s4c.cymru/clic",
+      "url": "https://www.s4c.cymru/clic/programme/948519029",
       "type": "TV or video",
       "level": "Canolradd and beyond",
       "dialect": "De",
       "cost": "Free",
-      "note": "The BBC's longest-running soap, on air since 1974, set in Cwmderi, a fictional village in the Gwendraeth valley: everyday south-west Welsh. New episodes go online at 10am on the day of broadcast. Search for it on S4C Clic or BBC iPlayer, and watch with subtitles. S4C Clic needs a free account.",
+      "note": "The BBC's longest-running soap, on air since 1974, set in Cwmderi, a fictional village in the Gwendraeth valley: everyday south-west Welsh. New episodes go online at 10am on the day of broadcast. Watch on S4C Clic, with Welsh or English subtitles. S4C Clic needs a free account.",
       "format": "TV, online",
       "status": "Active",
-      "checked": "2026-12-20",
-      "noteCy": "Opera sebon hynaf y BBC, ers 1974, ym mhentref Cwmderi yng Nghwm Gwendraeth: Cymraeg bob dydd y De-orllewin. Mae penodau newydd ar-lein am 10 y bore ar y diwrnod darlledu. Chwilia amdani ar S4C Clic neu BBC iPlayer. Mae angen cyfrif am ddim ar S4C Clic.",
+      "checked": "2027-01-02",
+      "noteCy": "Opera sebon hynaf y BBC, ers 1974, ym mhentref Cwmderi yng Nghwm Gwendraeth: Cymraeg bob dydd y De-orllewin. Mae penodau newydd ar-lein am 10 y bore ar y diwrnod darlledu. Gwylia ar S4C Clic, gydag isdeitlau Cymraeg neu Saesneg. Mae angen cyfrif am ddim ar S4C Clic.",
       "noteCyChecked": true
     },
     {
       "name": "Iaith ar Daith (S4C)",
-      "url": "https://www.s4c.cymru/clic",
+      "url": "https://www.s4c.cymru/clic/search?s=iaith%20ar%20daith",
       "type": "TV or video",
       "level": "Mynediad and beyond",
       "dialect": "Mixed",
       "cost": "Free",
-      "note": "Well-known faces learn Welsh on a road trip around Wales, each with a Welsh-speaking mentor. Encouraging for beginners: six series since 2020. Search for it on S4C Clic; which series are available may vary. S4C Clic needs a free account.",
+      "note": "Well-known faces learn Welsh on a road trip around Wales, each with a Welsh-speaking mentor. Encouraging for beginners. Series come and go on S4C Clic, so what's available varies; watch with Welsh or English subtitles. S4C Clic needs a free account.",
       "format": "TV, online",
       "status": "Active",
-      "checked": "2026-12-20",
-      "noteCy": "Pobl enwog yn dysgu Cymraeg ar daith o gwmpas Cymru, gyda mentor sy'n siarad Cymraeg. Mae'n dda i ddechreuwyr: chwe chyfres ers 2020. Chwilia amdani ar S4C Clic. Mae angen cyfrif am ddim ar S4C Clic.",
+      "checked": "2027-01-02",
+      "noteCy": "Pobl enwog yn dysgu Cymraeg ar daith o gwmpas Cymru, gyda mentor sy'n siarad Cymraeg. Mae'n dda i ddechreuwyr. Mae cyfresi'n mynd a dod ar S4C Clic, felly mae'r hyn sydd ar gael yn amrywio. Gwylia gydag isdeitlau Cymraeg neu Saesneg. Mae angen cyfrif am ddim ar S4C Clic.",
       "noteCyChecked": true
     },
     {
@@ -675,17 +661,17 @@
       }
     },
     {
-      "name": "Sgwrs Dysgwyr Cymraeg (Discord)",
+      "name": "Sgwrs Dysgwyr Cymraeg | Welsh Learners Chat (Discord)",
       "url": "https://discord.com/servers/sgwrs-dysgwyr-cymraeg-welsh-learners-chat-980950964678819860",
       "type": "Community online",
       "level": "All levels",
       "dialect": "Mixed",
       "cost": "Free",
-      "note": "Learner-run Discord server for chat and practice.",
+      "note": "A friendly, busy Discord community of over 2,000 Welsh learners and speakers. When you join, you choose your level, from absolute beginner to fluent. There are text channels for questions, translation help and pronunciation, and voice rooms for spoken practice. It's free, but you need a Discord account to join.",
       "format": "Online",
       "status": "Active",
-      "checked": "2026-12-17",
-      "noteCy": "Gweinydd Discord i ddysgwyr, ar gyfer sgwrsio ac ymarfer.",
+      "checked": "2027-01-02",
+      "noteCy": "Cymuned Discord gyfeillgar a phrysur, gyda dros 2,000 o ddysgwyr a siaradwyr Cymraeg. Pan wyt ti'n ymuno, rwyt ti'n dewis dy lefel, o ddechreuwr pur i rugl. Mae sianeli testun ar gyfer cwestiynau, help i gyfieithu ac ynganu, ac ystafelloedd llais i ymarfer siarad. Am ddim, ond rhaid cael cyfrif Discord i ymuno.",
       "noteCyChecked": true,
       "siarad": {
         "conf": [
@@ -699,8 +685,8 @@
           "type",
           "group"
         ],
-        "cy": "Teipio, nid siarad: ffordd dawel i ddechrau.",
-        "en": "Typing, not talking: a quiet way to start."
+        "cy": "Teipio, neu siarad yn yr ystafelloedd llais pan wyt ti'n barod.",
+        "en": "Type, or talk in the voice rooms when you're ready."
       }
     },
     {
@@ -713,7 +699,7 @@
       "note": "Reddit community for questions and resources.",
       "format": "Online",
       "status": "Active",
-      "checked": "2026-12-17",
+      "checked": "2027-01-02",
       "noteCy": "Cymuned ar Reddit ar gyfer cwestiynau ac adnoddau.",
       "noteCyChecked": true,
       "siarad": {
@@ -830,16 +816,16 @@
     },
     {
       "name": "Y Talwrn (Radio Cymru)",
-      "url": "https://www.bbc.co.uk/radiocymru",
+      "url": "https://www.bbc.co.uk/sounds/brand/b007sczc",
       "type": "Literature and poetry",
       "level": "Uwch and beyond",
       "dialect": "Mixed",
       "cost": "Free",
-      "note": "Radio Cymru's long-running poetry contest: teams of poets compete through the year, with a final at the National Eisteddfod. A good way to hear cynghanedd read aloud. Search for Y Talwrn on BBC Sounds.",
+      "note": "Radio Cymru's long-running poetry contest: two teams of poets compete each round for a place in the final at the National Eisteddfod. A good way to hear cynghanedd read aloud. It runs in series, so between series only a few episodes may be available on BBC Sounds.",
       "format": "Radio, online",
       "status": "Active",
-      "checked": "2026-12-20",
-      "noteCy": "Cystadleuaeth farddoniaeth Radio Cymru: timau o feirdd yn cystadlu drwy'r flwyddyn, gyda rownd derfynol yn yr Eisteddfod. Ffordd dda o glywed cynghanedd yn uchel. Chwilia am Y Talwrn ar BBC Sounds.",
+      "checked": "2027-01-02",
+      "noteCy": "Cystadleuaeth farddoniaeth Radio Cymru: dau dîm o feirdd yn cystadlu bob rownd am le yn y rownd derfynol yn yr Eisteddfod Genedlaethol. Ffordd dda o glywed cynghanedd yn uchel. Mae'n rhedeg mewn cyfresi, felly rhwng cyfresi efallai mai dim ond ychydig o benodau fydd ar BBC Sounds.",
       "noteCyChecked": true
     },
     {
@@ -869,7 +855,7 @@
       "noteCy": "Wyth gwers fideo am ddim ar y gynghanedd, tua chwarter awr yr un, gan y bardd Aneirin Karadog. Gan Lenyddiaeth Cymru a Barddas yn 2020. Yn Gymraeg, gyda'r enghreifftiau ar y sgrin.",
       "noteCyChecked": true,
       "status": "Active",
-      "checked": "2026-12-20"
+      "checked": "2027-01-02"
     },
     {
       "name": "Tŷ Newydd Writing Centre",
@@ -1199,7 +1185,7 @@
       "note": "BBC podcast in which Francesca Sciarrillo and Stephen Rule (Doctor Cymraeg) talk about all sorts of things to do with the Welsh language.",
       "format": "Podcast",
       "status": "Active",
-      "checked": "2026-12-19",
+      "checked": "2027-01-02",
       "noteCy": "Podlediad y BBC. Mae Francesca Sciarrillo a Stephen Rule yn siarad am bob math o bethau am y Gymraeg.",
       "noteCyChecked": true
     },
@@ -1266,11 +1252,11 @@
       "level": "Mixed levels",
       "dialect": "Not stated",
       "cost": "Free",
-      "note": "S4C's daily quiz app: 10 questions in Welsh, as fast as you can, with prizes.",
-      "format": "App, online",
+      "note": "S4C's free daily quiz: 10 questions in Welsh, as fast as you can, with prizes. It's an app, so you'll need to download it for iPhone or Android.",
+      "format": "App",
       "status": "Active",
-      "checked": "2026-12-19",
-      "noteCy": "Cwis bob dydd gan S4C: 10 cwestiwn, mor gyflym ag sy'n bosib. Mae gwobrau hefyd.",
+      "checked": "2027-01-02",
+      "noteCy": "Cwis bob dydd am ddim gan S4C: 10 cwestiwn, mor gyflym ag sy'n bosib, gyda gwobrau. Ap ydy o, felly rhaid ei lawrlwytho ar iPhone neu Android.",
       "noteCyChecked": true
     },
     {
