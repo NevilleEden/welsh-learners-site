@@ -1037,6 +1037,23 @@
       }
     },
     {
+      "name": "Cyw apps for families (S4C)",
+      "url": "https://cyw.cymru/aps/",
+      "type": "App",
+      "level": "Mynediad",
+      "dialect": "Not stated",
+      "cost": "Free",
+      "note": "S4C's free Welsh-language apps for young children, from Cyw. Start with Cywion Bach – Geiriau Cyntaf: 52 first words for children aged 0 to 3, designed so parents and carers can learn Welsh alongside their child. There are also Byd Cyw (games, songs and bedtime stories), Cyw Tiwb (every Cyw programme for under-6s, with no adverts and no login) and Antur Cyw (learning games). For iPhone, iPad and Android; most are on Amazon Kindle too.",
+      "format": "App",
+      "status": "Active",
+      "checked": "2027-01-02",
+      "noteCy": "Apiau Cymraeg am ddim gan Cyw S4C i blant bach. Dechreua gyda Cywion Bach – Geiriau Cyntaf: 52 o eiriau cyntaf i blant 0 i 3 oed, wedi'i gynllunio i rieni a gwarchodwyr ddysgu Cymraeg ochr yn ochr â'u plentyn. Mae Byd Cyw (gemau, caneuon a straeon amser gwely), Cyw Tiwb (holl raglenni Cyw i blant dan 6 oed, heb hysbysebion a heb fewngofnodi) ac Antur Cyw (gemau dysgu) hefyd. Ar iPhone, iPad ac Android; mae'r rhan fwyaf ar Amazon Kindle hefyd.",
+      "noteCyChecked": true,
+      "for": [
+        "family"
+      ]
+    },
+    {
       "name": "Doctor Cymraeg books",
       "url": "https://www.doctorcymraeg.com/",
       "type": "Reader or book",
