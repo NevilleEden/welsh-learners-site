@@ -273,11 +273,11 @@
       "level": "Mynediad to Uwch",
       "dialect": "Mixed",
       "cost": "Free",
-      "note": "Learn Welsh's magazines for learners, with articles graded for every level. The newest issue we could find is summer 2025.",
+      "note": "Free magazines from Learn Welsh, with articles for every level from Mynediad to Uwch. The link to read the latest issue (summer 2025) is missing from Learn Welsh's page at the moment; we've asked them about it.",
       "format": "Online",
       "status": "Needs check",
-      "checked": "2026-12-17",
-      "noteCy": "Cylchgronau Dysgu Cymraeg i ddysgwyr, gydag erthyglau ar gyfer pob lefel. Haf 2025 ydy'r rhifyn diweddaraf i ni ei weld.",
+      "checked": "2027-01-02",
+      "noteCy": "Cylchgronau am ddim gan Dysgu Cymraeg, gydag erthyglau ar gyfer pob lefel o Mynediad i Uwch. Mae'r ddolen i ddarllen y rhifyn diweddaraf (haf 2025) ar goll o dudalen Dysgu Cymraeg ar hyn o bryd; rydyn ni wedi gofyn iddyn nhw amdani.",
       "noteCyChecked": true
     },
     {
@@ -287,11 +287,11 @@
       "level": "Canolradd to Uwch",
       "dialect": "Mixed",
       "cost": "Free",
-      "note": "Bilingual articles side by side; includes a common idioms list.",
+      "note": "Bilingual articles, Welsh and English side by side, with a list of common idioms. Published 2017–2019 and no longer updated, but still a good archive of reading practice.",
       "format": "Online",
-      "status": "Active",
-      "checked": "2026-12-17",
-      "noteCy": "Erthyglau yn Gymraeg ac yn Saesneg, ochr yn ochr. Mae rhestr o idiomau hefyd.",
+      "status": "Archive",
+      "checked": "2027-01-02",
+      "noteCy": "Erthyglau dwyieithog, Cymraeg a Saesneg ochr yn ochr, gyda rhestr o idiomau cyffredin. Cyhoeddwyd 2017–2019 a does dim byd newydd yn cael ei ychwanegu, ond mae'n dal yn archif dda i ymarfer darllen.",
       "noteCyChecked": true
     },
     {
@@ -368,14 +368,14 @@
       "name": "Liz Learns Welsh",
       "url": "https://podcasts.apple.com/podcast/id1540408645",
       "type": "Podcast or radio",
-      "level": "All levels",
+      "level": "Mynediad to Sylfaen",
       "dialect": "Not stated",
       "cost": "Free",
-      "note": "A learner chats to other learners about getting to grips with Welsh.",
+      "note": "A learner talks, in English and Welsh, with other learners about why they started learning and what helped them, including tips, books and recommendations. Nine episodes from 2020 to 2022; the series has finished, but it's still good listening for early learners.",
       "format": "Podcast",
-      "status": "Active",
-      "checked": "2026-12-17",
-      "noteCy": "Dysgwraig yn sgwrsio gyda dysgwyr eraill am ddysgu Cymraeg.",
+      "status": "Archive",
+      "checked": "2027-01-02",
+      "noteCy": "Dysgwraig yn sgwrsio, yn Saesneg ac yn Gymraeg, gyda dysgwyr eraill am pam wnaethon nhw ddechrau dysgu a beth helpodd nhw, gan gynnwys syniadau, llyfrau ac argymhellion. Naw pennod rhwng 2020 a 2022; mae'r gyfres wedi gorffen, ond mae'n dal yn werth gwrando arni i ddysgwyr newydd.",
       "noteCyChecked": true
     },
     {
@@ -385,11 +385,11 @@
       "level": "Mynediad",
       "dialect": "Not stated",
       "cost": "Free",
-      "note": "Bilingual podcast for learners at the start of their journey.",
+      "note": "A podcast for brand-new learners, mostly in English with Welsh mixed in. Nine episodes from 2023 to 2024; the series has finished, but it's an easy way in for complete beginners.",
       "format": "Podcast",
-      "status": "Active",
-      "checked": "2026-12-17",
-      "noteCy": "Podlediad dwyieithog i ddysgwyr ar ddechrau'r daith.",
+      "status": "Archive",
+      "checked": "2027-01-02",
+      "noteCy": "Podlediad i ddysgwyr newydd sbon, yn Saesneg gan fwyaf gyda Chymraeg yma ac acw. Naw pennod rhwng 2023 a 2024; mae'r gyfres wedi gorffen, ond mae'n ffordd hawdd i ddechreuwyr pur ddechrau arni.",
       "noteCyChecked": true
     },
     {
@@ -527,11 +527,11 @@
       "level": "All levels",
       "dialect": "Local",
       "cost": "Free",
-      "note": "Shops and businesses happy to chat with learners in Welsh. Map of businesses on the page.",
+      "note": "Shops and businesses across Wales that are happy to chat with learners in Welsh. The page lists businesses by area, with a map.",
       "format": "In person",
       "status": "Active",
-      "checked": "2026-12-17",
-      "noteCy": "Siopau a busnesau sy'n hapus i siarad Cymraeg gyda dysgwyr. Mae map ar y dudalen.",
+      "checked": "2027-01-02",
+      "noteCy": "Siopau a busnesau ar draws Cymru sy'n hapus i siarad Cymraeg gyda dysgwyr. Mae'r dudalen yn rhestru busnesau fesul ardal, gyda map.",
       "noteCyChecked": true,
       "siarad": {
         "conf": [
@@ -838,7 +838,7 @@
       "note": "Myrddin ap Dafydd's course in cynghanedd, free online in Welsh: lessons from the basics up to the cywydd and the englyn, with the stress on hearing cynghanedd rather than just counting rules. Published online by Geraint Jones (Gwasg Aredig) by kind permission of the author. The book is published by Gwasg Carreg Gwalch, in a new edition with extra notes on modern strict metres: if you find the course useful, please support the author and publisher by buying a copy from a Welsh bookshop or Ffolio, the Books Council of Wales shop (link below).",
       "format": "Online",
       "status": "Active",
-      "checked": "2026-12-20",
+      "checked": "2027-01-02",
       "noteCy": "Cwrs cynghanedd Myrddin ap Dafydd, am ddim ar-lein yn Gymraeg, trwy ganiatâd yr awdur: gwersi o'r dechrau hyd at y cywydd a'r englyn. Y glust sy'n bwysig, nid cyfrif rheolau yn unig. Mae'r llyfr gan Wasg Carreg Gwalch, mewn argraffiad newydd. Os ydy'r cwrs yn ddefnyddiol, pryna gopi mewn siop lyfrau Gymraeg neu ar Ffolio, siop Cyngor Llyfrau Cymru (dolen isod).",
       "noteCyChecked": true,
       "buy": "https://www.ffolio.cymru/products/9781845274504"
@@ -989,8 +989,8 @@
       ]
     },
     {
-      "name": "Cymraeg i Blant (Mudiad Meithrin)",
-      "url": "https://meithrin.cymru/cymraeg-i-blant/?lang=en",
+      "name": "Cymraeg i Blant / Welsh for Kids (Mudiad Meithrin)",
+      "url": "https://meithrin.cymru/cymraeg-for-kids/?lang=en",
       "type": "Using Welsh",
       "level": "Mynediad",
       "dialect": "Local",
@@ -998,7 +998,7 @@
       "note": "Free weekly groups for new and expecting parents: baby massage, baby yoga, and Welsh rhyme, story and sign sessions, plus online 'Me and my baby' sessions. No Welsh needed to join.",
       "format": "In person, online",
       "status": "Active",
-      "checked": "2026-12-19",
+      "checked": "2027-01-02",
       "noteCy": "Grwpiau am ddim bob wythnos i rieni newydd: tylino babi, ioga babi, a sesiynau hwiangerddi, stori ac arwyddo. Does dim angen siarad Cymraeg i ymuno.",
       "noteCyChecked": true,
       "for": [

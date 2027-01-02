@@ -165,6 +165,7 @@
     if (e.beta) tags.push('<span class="tag warn">Fersiwn prawf · Beta</span>');
     if (e.status === "Needs check") tags.push('<span class="tag warn">Angen gwirio · Needs check</span>');
     if (e.status === "Frozen") tags.push('<span class="tag warn">Wedi\'i rewi · Not updated</span>');
+    if (e.status === "Archive") tags.push('<span class="tag" title="Cyfres wedi gorffen: gwerth gwrando o hyd, ond dim penodau newydd · Finished series: still worth a look, but nothing new is being added">Archif · Archive</span>');
     var meta = e.checked ? "Gwiriwyd · Checked: " + fmtDate(e.checked) : "Heb ei wirio eto · Not yet checked";
     return '<li class="card k-' + (KIND[e.type] || "other") + '">' +
       "<h3>" + title + "</h3>" +
