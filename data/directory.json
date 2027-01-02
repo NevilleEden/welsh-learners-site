@@ -1037,6 +1037,23 @@
       }
     },
     {
+      "name": "Cyw (S4C)",
+      "url": "https://cyw.cymru",
+      "type": "Using Welsh",
+      "level": "Mynediad",
+      "dialect": "Not stated",
+      "cost": "Free",
+      "note": "Cyw, S4C's Welsh-language service for young children, on the web: songs, games, things to make and Cyw programmes to watch, all free in your browser, with nothing to download. A fun way for families to hear and enjoy Welsh together, whether or not they speak it at home.",
+      "format": "Online",
+      "status": "Active",
+      "checked": "2027-01-02",
+      "noteCy": "Cyw, gwasanaeth Cymraeg S4C i blant bach, ar y we: caneuon, gemau, pethau i'w creu a rhaglenni Cyw i'w gwylio, i gyd am ddim yn dy borwr, heb ddim i'w lawrlwytho. Ffordd hwyliog i deuluoedd glywed a mwynhau Cymraeg gyda'i gilydd, os ydyn nhw'n siarad Cymraeg adre neu beidio.",
+      "noteCyChecked": true,
+      "for": [
+        "family"
+      ]
+    },
+    {
       "name": "Cyw apps for families (S4C)",
       "url": "https://cyw.cymru/aps/",
       "type": "App",
